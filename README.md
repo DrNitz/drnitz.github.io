@@ -40,6 +40,7 @@ Relative links work locally; canonical and social URLs point at the production d
 |---|---|
 | `index.html` | Portfolio landing page — bio, project cards, contact |
 | `anraksha/index.html` | Anraksha by Dr.Nitz — health notes and early signs (in development); served at `/anraksha/` |
+| `anraksha/hypertension/` | Hypertension masterclass — 30-slide deck, notes and diagrams; served at `/anraksha/hypertension/` |
 | `nnotes/index.html` | Nnotes Android app showcase — `/nnotes/` |
 | `nnotes/privacy/index.html` | Nnotes app privacy policy and terms — `/nnotes/privacy/` (linked from Google Play) |
 | `privacy/index.html` | Privacy policy for this website — `/privacy/` |
@@ -49,7 +50,7 @@ Relative links work locally; canonical and social URLs point at the production d
 - `assets/` — shared CSS (base reset/reduced-motion and the clay dock navigation)
 - `About/` — Nnotes user manual, Play Store listing copy and folder overview
 - `medical-animation.svg`, `image/`, `*.jpg`, `anatomy_bg.png` — site assets
-- `sitemap.xml`, `robots.txt`, `CNAME`, `.nojekyll`, `ads.txt`, `app-ads.txt` — crawler/domain/monetization config
+- `sitemap.xml`, `robots.txt`, `llms.txt`, `CNAME`, `.nojekyll`, `ads.txt`, `app-ads.txt` — crawler/domain/monetization config
 
 ### Deployment
 
@@ -68,7 +69,7 @@ Licensed under the [MIT License](LICENSE) for original site content; third-party
 
 ## 🩺 About Dr.N
 
-> *"Medicine is my full-time vocation, while coding is my fun sandbox. I'm definitely not a master developer — I'm a passionate enthusiast who learns by building real tools, experimenting with AI, and relying heavily on brilliant co-developers like Lead Developer Harshita to make things actually work reliably!"*
+> *"Medicine is my full-time vocation, while coding is my fun sandbox. I'm an enthusiast who learns by building real tools — and by relying on brilliant collaborators like Lead Developer Harshita to make things work reliably."*
 
 ```yaml
 👤 name: Dr.N
@@ -121,7 +122,7 @@ Licensed under the [MIT License](LICENSE) for original site content; third-party
           <img src="https://img.shields.io/badge/🛡️%20Privacy-45A29E?style=for-the-badge&logo=shield&logoColor=white" />
         </a>
       </p>
-      <p align="center"><i>Ad-supported Android handwriting app: infinite canvas, on-device recognition, PDF annotation, vector export and 7 animated companions. Notes stay on your device. Lead Dev: <b>Harshita</b> | Co-Dev: <b>Dr.N</b>.</i></p>
+      <p align="center"><i>Ad-supported Android handwriting app: infinite canvas, on-device recognition, PDF annotation, vector export and 10 animated companions. Notes stay on your device. Lead Dev: <b>Harshita</b> | Co-Dev: <b>Dr.N</b>.</i></p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">💊 Med Reminder</h3>

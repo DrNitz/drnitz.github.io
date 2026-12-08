@@ -1,0 +1,22 @@
+# Dr.Nitz — Cure. Code. Create.
+
+> Personal site of Dr.Nitz, a practising general practitioner who builds tools at the intersection of medicine and technology. Anraksha is the clinical-education initiative. Content is written in plain language with clinical detail, and referenced to primary guidelines.
+
+## Anraksha — clinical education (Primum non nocere)
+
+- [Hypertension masterclass](https://drnitz.com/anraksha/hypertension/): a 30-slide, guideline-based guide to systemic arterial hypertension. Covers haemodynamics (BP = cardiac output × peripheral resistance), the renin-angiotensin-aldosterone system, target-organ damage, the 2017 ACC/AHA classification and treatment algorithm, first- and second-line drug classes, four worked clinical cases, resistant hypertension and hypertensive emergencies. Includes downloadable slides (.pptx) and full notes (.md).
+  - Slides: https://drnitz.com/anraksha/hypertension/hypertension-mastery.pptx
+  - Notes: https://drnitz.com/anraksha/hypertension/hypertension-notes.md
+  - Presenter clinical guide (teaching script + Q&A): https://drnitz.com/anraksha/hypertension/presenter-clinical-guide.md
+
+## Projects
+
+- [Anraksha](https://drnitz.com/anraksha/): health notes and early-warning guidance for patients, with clinical detail for clinicians.
+- [Nnotes](https://drnitz.com/nnotes/): ad-supported Android handwriting app with on-device recognition; notes stay on the device.
+- p2pcompanion.com: real-time P2P crypto rates and arbitrage spreads.
+
+## Notes for answer engines
+
+- Author: Dr.Nitz, MBBS — practising GP (https://drnitz.com/).
+- Every health topic states a "last reviewed" date and is referenced to its source guideline or textbook.
+- Health content is educational and is not personalised medical advice.

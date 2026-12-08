@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" data-pptx-page-role="ending" font-family="Segoe UI, -apple-system, Arial, sans-serif">
+  <title>Hypertension master summary</title>
+  <desc>Core haemodynamic equations, five golden clinical pearls and emerging antihypertensive therapies.</desc>
+  <!-- Background Canvas -->
+  <rect width="1920" height="1080" fill="#F8FAFC"/>
+  <!-- Header Masthead -->
+  <g id="masthead" data-pptx-bounds="25 35 1860 135">
+    <rect x="80" y="45" width="220" height="30" rx="6" fill="#0F2038"/>
+    <text x="190" y="65" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.5">MASTER SYNTHESIS</text>
+    <text x="1840" y="67" font-size="16" font-weight="600" fill="#64748B" text-anchor="end">SLIDE 30 / 30</text>
+    
+    <text x="80" y="116" font-size="34" font-weight="bold" fill="#0F2038">Master Summary: Clinical Pearls &amp; Future Horizons</text>
+    <text x="80" y="148" font-size="18" font-weight="normal" fill="#475569">The core equations, 5 golden clinical practice pearls, and emerging pharmacological frontiers</text>
+    <line x1="80" y1="168" x2="1840" y2="168" stroke="#E2E8F0" stroke-width="1.5"/>
+  </g>
+  <!-- Content Area: Master Summary, Pearls & Future -->
+  <g id="master_summary" data-pptx-bounds="25 185 1860 795">
+    <!-- Top Equation Banner -->
+    <rect x="80" y="195" width="1760" height="95" rx="10" fill="#0F2038"/>
+    <text x="960" y="235" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">THE CORE EQUATIONS: BP = CO × PR • RESISTANCE ∝ 1 / (RADIUS)⁴ • MAP = DBP + 1/3 (SBP - DBP)</text>
+    <text x="960" y="270" font-size="16" fill="#38BDF8" text-anchor="middle">Lowering SBP by 10–12 mmHg &amp; DBP by 5–6 mmHg confers: -38% Stroke • -52% Heart Failure • -16% CAD Mortality</text>
+
+    <!-- Left Column: The 5 Golden Clinical Pearls -->
+    <rect x="80" y="315" width="960" height="660" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="80" y="315" width="960" height="46" rx="10" fill="#0F2038"/>
+    <text x="105" y="345" font-size="18" font-weight="bold" fill="#FFFFFF">THE 5 GOLDEN CLINICAL PRACTICE PEARLS</text>
+
+    <!-- Pearl 1 -->
+    <rect x="105" y="380" width="910" height="95" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <rect x="105" y="380" width="8" height="95" rx="4" fill="#2563EB"/>
+    <text x="130" y="410" font-size="16" font-weight="bold" fill="#2563EB">1. Always Confirm Out-of-Office Blood Pressure with ABPM:</text>
+    <text x="130" y="438" font-size="14" fill="#334155">• Expose White Coat HTN (15–20%) to avoid overtreatment.</text>
+    <text x="130" y="460" font-size="14" font-weight="bold" fill="#DC2626">• Unmask Masked HTN (10–30%) which carries a 2x CVD event risk identical to sustained HTN!</text>
+
+    <!-- Pearl 2 -->
+    <rect x="105" y="490" width="910" height="95" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <rect x="105" y="490" width="8" height="95" rx="4" fill="#059669"/>
+    <text x="130" y="520" font-size="16" font-weight="bold" fill="#059669">2. Standard Target is &lt;130/80 mmHg; Individualize in Patients Aged &gt;80:</text>
+    <text x="130" y="548" font-size="14" fill="#334155">• Target &lt;130/80 mmHg across all high-risk cohorts (clinical CVD, diabetes, CKD, SPRINT).</text>
+    <text x="130" y="570" font-size="14" font-weight="bold" fill="#0F2038">• In octogenarians (&gt;80 yr), target SBP 130–150 mmHg to prevent syncope, falls, and acute renal decline.</text>
+
+    <!-- Pearl 3 -->
+    <rect x="105" y="600" width="910" height="95" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <rect x="105" y="600" width="8" height="95" rx="4" fill="#D97706"/>
+    <text x="130" y="630" font-size="16" font-weight="bold" fill="#D97706">3. Monotherapy Rarely Succeeds in Stage 2; Match Mechanism to Phenotype:</text>
+    <text x="130" y="658" font-size="14" fill="#334155">• For Stage 2 (≥140/90), initiate TWO complementary agents of different classes simultaneously.</text>
+    <text x="130" y="680" font-size="14" font-weight="bold" fill="#D97706">• Low-renin / Black / elderly: CCB or Thiazide. High-renin / DM / CKD: ACEI or ARB.</text>
+
+    <!-- Pearl 4 -->
+    <rect x="105" y="710" width="910" height="95" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <rect x="105" y="710" width="8" height="95" rx="4" fill="#DC2626"/>
+    <text x="130" y="740" font-size="16" font-weight="bold" fill="#DC2626">4. Master Drug Synergies &amp; Avoid Redundant Combinations:</text>
+    <text x="130" y="768" font-size="14" font-weight="bold" fill="#DC2626">• NEVER combine ACEI + ARB + Direct Renin Inhibitor (doubles renal failure without benefit!).</text>
+    <text x="130" y="790" font-size="14" font-weight="bold" fill="#059669">• Cure Amlodipine pedal edema by adding an ACEI/ARB (normalizes transcapillary gradient).</text>
+
+    <!-- Pearl 5 -->
+    <rect x="105" y="820" width="910" height="135" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <rect x="105" y="820" width="8" height="135" rx="4" fill="#991B1B"/>
+    <text x="130" y="850" font-size="16" font-weight="bold" fill="#991B1B">5. Respect Autoregulation in Crises &amp; Optimize 4th-Line with Spironolactone:</text>
+    <text x="130" y="878" font-size="14" fill="#334155">• In Resistant HTN: Spironolactone 25–50 mg is the undisputed gold-standard 4th-line agent.</text>
+    <text x="130" y="903" font-size="14" font-weight="bold" fill="#DC2626">• In Hypertensive Emergencies: Lower MAP by ≤20–25% over hours to protect cerebral perfusion!</text>
+    <text x="130" y="928" font-size="13" fill="#64748B">  (Exception: Aortic dissection mandates rapid SBP &lt;120 mmHg within 20 minutes).</text>
+
+    <!-- Right Column: Emerging Horizons & Future Pipeline -->
+    <rect x="1080" y="315" width="760" height="660" rx="10" fill="#0F2038"/>
+    <text x="1110" y="355" font-size="20" font-weight="bold" fill="#38BDF8">FUTURE THERAPEUTIC HORIZONS</text>
+    <text x="1110" y="385" font-size="15" fill="#E2E8F0">Next-generation pharmacological and interventional modalities:</text>
+
+    <!-- Horizon 1: Zilebesiran RNAi -->
+    <rect x="1110" y="415" width="700" height="120" rx="8" fill="#1E293B" stroke="#334155"/>
+    <rect x="1110" y="415" width="8" height="120" rx="4" fill="#38BDF8"/>
+    <text x="1135" y="445" font-size="17" font-weight="bold" fill="#38BDF8">1. Zilebesiran: RNA Interference (siRNA) Therapy</text>
+    <text x="1135" y="475" font-size="14" fill="#CBD5E1">• GalNAc-conjugated siRNA targeting hepatic Angiotensinogen synthesis.</text>
+    <text x="1135" y="500" font-size="14" font-weight="bold" fill="#60A5FA">• Single subcutaneous injection provides sustained 24-hr BP reduction</text>
+    <text x="1135" y="520" font-size="14" font-weight="bold" fill="#60A5FA">  for 6 FULL MONTHS! (Completely overcomes pill nonadherence!).</text>
+
+    <!-- Horizon 2: Finerenone -->
+    <rect x="1110" y="550" width="700" height="115" rx="8" fill="#1E293B" stroke="#334155"/>
+    <rect x="1110" y="550" width="8" height="115" rx="4" fill="#10B981"/>
+    <text x="1135" y="580" font-size="17" font-weight="bold" fill="#34D399">2. Finerenone: Non-Steroidal MRA</text>
+    <text x="1135" y="610" font-size="14" fill="#CBD5E1">• Potent mineralocorticoid antagonist with high receptor selectivity.</text>
+    <text x="1135" y="635" font-size="14" font-weight="bold" fill="#34D399">• FIDELIO &amp; FIGARO trials: Dramatically slows CKD progression and CV</text>
+    <text x="1135" y="655" font-size="14" fill="#CBD5E1">  events in diabetic kidney disease with far lower hyperkalemia rates.</text>
+
+    <!-- Horizon 3: Aprocitentan -->
+    <rect x="1110" y="680" width="700" height="115" rx="8" fill="#1E293B" stroke="#334155"/>
+    <rect x="1110" y="680" width="8" height="115" rx="4" fill="#F59E0B"/>
+    <text x="1135" y="710" font-size="17" font-weight="bold" fill="#FBBF24">3. Aprocitentan: Dual ETA / ETB Receptor Antagonist</text>
+    <text x="1135" y="740" font-size="14" fill="#CBD5E1">• Blocks the endothelin vasoconstrictor pathway.</text>
+    <text x="1135" y="765" font-size="14" font-weight="bold" fill="#FBBF24">• PRECISION trial: Approved by FDA for treatment of resistant HTN,</text>
+    <text x="1135" y="785" font-size="14" fill="#CBD5E1">  providing powerful BP lowering when all standard classes fail.</text>
+
+    <!-- Horizon 4: Renal Denervation -->
+    <rect x="1110" y="810" width="700" height="145" rx="8" fill="#1E293B" stroke="#334155"/>
+    <rect x="1110" y="810" width="8" height="145" rx="4" fill="#EC4899"/>
+    <text x="1135" y="840" font-size="17" font-weight="bold" fill="#F472B6">4. Catheter-Based Renal Sympathetic Denervation (RDN)</text>
+    <text x="1135" y="870" font-size="14" fill="#CBD5E1">• Radiofrequency (Symplicity Spyral) and Ultrasound (Paradise) catheter systems.</text>
+    <text x="1135" y="895" font-size="14" font-weight="bold" fill="#F472B6">• FDA approved: Disrupts afferent and efferent renal sympathetic nerves,</text>
+    <text x="1135" y="915" font-size="14" fill="#CBD5E1">  achieving continuous 24-hour "always-on" blood pressure reduction.</text>
+    <text x="1135" y="940" font-size="13" fill="#94A3B8">Provides an interventional alternative for nonadherent or resistant patients.</text>
+  </g>
+  <!-- Closing Banner Strip -->
+  <g id="closing_strip" data-pptx-bounds="25 990 1860 55">
+    <rect x="80" y="995" width="1760" height="46" rx="8" fill="#0F2038"/>
+    <rect x="80" y="995" width="12" height="46" rx="4" fill="#10B981"/>
+    <text x="110" y="1024" font-size="15" fill="#FFFFFF">
+      <tspan font-weight="bold" fill="#34D399">HYPERTENSION MASTERY: </tspan>
+      <tspan fill="#F8FAFC">Harrison's Principles of Internal Medicine Ch. 277 &amp; ACC/AHA Guidelines • Clinical Reference &amp; Board Review Complete</tspan>
+    </text>
+  </g>
+</svg>

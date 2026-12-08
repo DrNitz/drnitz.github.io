@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" data-pptx-page-role="section" font-family="Segoe UI, -apple-system, Arial, sans-serif">
+  <title>The 6-domain clinical framework for hypertension</title>
+  <desc>Six domains of hypertension: epidemiology, hemodynamics, target-organ pathology, diagnosis, pharmacotherapy and resistant or emergency management.</desc>
+  <!-- Background Canvas -->
+  <rect width="1920" height="1080" fill="#F8FAFC"/>
+  <!-- Header Masthead -->
+  <g id="masthead" data-pptx-bounds="25 35 1860 135">
+    <rect x="80" y="45" width="220" height="30" rx="6" fill="#0F2038"/>
+    <text x="190" y="65" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.5">CLINICAL OVERVIEW</text>
+    <text x="1840" y="67" font-size="16" font-weight="600" fill="#64748B" text-anchor="end">SLIDE 02 / 30</text>
+    
+    <text x="80" y="116" font-size="34" font-weight="bold" fill="#0F2038">The 6-Domain Clinical Framework</text>
+    <text x="80" y="148" font-size="18" font-weight="normal" fill="#475569">Systematic progression from basic pathophysiology to bedside decision-making and crisis management</text>
+    <line x1="80" y1="168" x2="1840" y2="168" stroke="#E2E8F0" stroke-width="1.5"/>
+  </g>
+  <!-- Content Area: 6-Card Grid -->
+  <g id="curriculum_grid" data-pptx-bounds="25 185 1860 795">
+    <!-- Domain 1 -->
+    <rect x="80" y="200" width="560" height="360" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="80" y="200" width="560" height="50" rx="10" fill="#0F2038"/>
+    <text x="105" y="232" font-size="18" font-weight="bold" fill="#FFFFFF">DOMAIN 1: Epidemiology &amp; Heritability</text>
+    <text x="105" y="280" font-size="16" font-weight="bold" fill="#DC2626">• Global Disease Burden &amp; 9.4M Annual Deaths</text>
+    <text x="105" y="310" font-size="15" fill="#475569">Epidemiological variation across populations and age cohorts.</text>
+    <text x="105" y="340" font-size="16" font-weight="bold" fill="#0F2038">• Racial Disparities &amp; The NHANES Control Gap</text>
+    <text x="105" y="370" font-size="15" fill="#475569">Earlier onset and severe ESRD/stroke morbidity in African Americans.</text>
+    <text x="105" y="400" font-size="16" font-weight="bold" fill="#0F2038">• Polygenic Architecture &amp; Epigenetics</text>
+    <text x="105" y="430" font-size="15" fill="#475569">&gt;100 gene polymorphisms explain 3.5% variance; missing heritability</text>
+    <text x="105" y="455" font-size="15" fill="#475569">governed by environmental DNA modifications.</text>
+    <rect x="105" y="490" width="510" height="45" rx="6" fill="#F1F5F9"/>
+    <text x="120" y="518" font-size="14" font-weight="600" fill="#0F2038">Core Focus: Population dynamics and gene-environment synergy</text>
+    
+    <!-- Domain 2 -->
+    <rect x="680" y="200" width="560" height="360" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="680" y="200" width="560" height="50" rx="10" fill="#0F2038"/>
+    <text x="705" y="232" font-size="18" font-weight="bold" fill="#FFFFFF">DOMAIN 2: Hemodynamics &amp; Pathophysiology</text>
+    <text x="705" y="280" font-size="16" font-weight="bold" fill="#2563EB">• Primary Determinants: BP = CO × PR</text>
+    <text x="705" y="310" font-size="15" fill="#475569">Cardiac output, stroke volume, and Poiseuille's 4th power radius law.</text>
+    <text x="705" y="340" font-size="16" font-weight="bold" fill="#0F2038">• Renal Volume &amp; Pressure-Natriuresis</text>
+    <text x="705" y="370" font-size="15" fill="#475569">Sodium chloride specificity; rightward curve shift in impaired kidneys.</text>
+    <text x="705" y="400" font-size="16" font-weight="bold" fill="#0F2038">• Neurohumoral Axes: RAAS, ANS &amp; Vessels</text>
+    <text x="705" y="430" font-size="15" fill="#475569">Renin release triggers, AT1R vs AT2R, ENaC, baroreflex resetting,</text>
+    <text x="705" y="455" font-size="15" fill="#475569">pulse wave reflection, and smooth muscle ion transport.</text>
+    <rect x="705" y="490" width="510" height="45" rx="6" fill="#EFF6FF"/>
+    <text x="720" y="518" font-size="14" font-weight="600" fill="#1E40AF">Core Focus: The biochemical and vascular engines of blood pressure</text>
+
+    <!-- Domain 3 -->
+    <rect x="1280" y="200" width="560" height="360" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="1280" y="200" width="560" height="50" rx="10" fill="#0F2038"/>
+    <text x="1305" y="232" font-size="18" font-weight="bold" fill="#FFFFFF">DOMAIN 3: Target Organ Pathophysiology</text>
+    <text x="1305" y="280" font-size="16" font-weight="bold" fill="#DC2626">• Hypertensive Heart Disease</text>
+    <text x="1305" y="310" font-size="15" fill="#475569">LVH concentric remodeling, diastolic dysfunction (HFpEF), and CAD.</text>
+    <text x="1305" y="340" font-size="16" font-weight="bold" fill="#0F2038">• Cerebrovascular Injury &amp; Autoregulation</text>
+    <text x="1305" y="370" font-size="15" fill="#475569">Stroke (85% ischemic, 15% hemorrhagic), dementia, encephalopathy.</text>
+    <text x="1305" y="400" font-size="16" font-weight="bold" fill="#0F2038">• Nephrosclerosis &amp; Peripheral Arteries</text>
+    <text x="1305" y="430" font-size="15" fill="#475569">Glomerulosclerosis, micro/macroalbuminuria, vicious nephron loss,</text>
+    <text x="1305" y="455" font-size="15" fill="#475569">claudication, and Ankle-Brachial Index (ABI) diagnostic thresholds.</text>
+    <rect x="1305" y="490" width="510" height="45" rx="6" fill="#FEF2F2"/>
+    <text x="1320" y="518" font-size="14" font-weight="600" fill="#991B1B">Core Focus: Preventing end-organ damage and premature death</text>
+
+    <!-- Domain 4 -->
+    <rect x="80" y="590" width="560" height="380" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="80" y="590" width="560" height="50" rx="10" fill="#0F2038"/>
+    <text x="105" y="622" font-size="18" font-weight="bold" fill="#FFFFFF">DOMAIN 4: Classification &amp; Workup</text>
+    <text x="105" y="670" font-size="16" font-weight="bold" fill="#059669">• 2017 ACC/AHA Adult Guidelines</text>
+    <text x="105" y="700" font-size="15" fill="#475569">Normal, Elevated, Stage 1 (130-139 / 80-89), Stage 2 (≥140 / ≥90).</text>
+    <text x="105" y="730" font-size="16" font-weight="bold" fill="#0F2038">• Out-of-Office Monitoring &amp; ABPM</text>
+    <text x="105" y="760" font-size="15" fill="#475569">White coat (15-20%) vs Masked HTN (10-30%); nocturnal dipping.</text>
+    <text x="105" y="790" font-size="16" font-weight="bold" fill="#0F2038">• Primary vs. Secondary Etiologies</text>
+    <text x="105" y="820" font-size="15" fill="#475569">Metabolic syndrome; screening for renal parenchymal, renovascular,</text>
+    <text x="105" y="845" font-size="15" fill="#475569">Conn's, Cushing's, pheochromocytoma, OSA, and monogenic forms.</text>
+    <rect x="105" y="900" width="510" height="45" rx="6" fill="#ECFDF5"/>
+    <text x="120" y="928" font-size="14" font-weight="600" fill="#065F46">Core Focus: Accurate diagnosis and identifying curable causes</text>
+
+    <!-- Domain 5 -->
+    <rect x="680" y="590" width="560" height="380" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="680" y="590" width="560" height="50" rx="10" fill="#0F2038"/>
+    <text x="705" y="622" font-size="18" font-weight="bold" fill="#FFFFFF">DOMAIN 5: Pharmacotherapy &amp; Cases</text>
+    <text x="705" y="670" font-size="16" font-weight="bold" fill="#2563EB">• The 6 Major Oral Drug Formularies</text>
+    <text x="705" y="700" font-size="15" fill="#475569">Full tables: Thiazides, Loops, MRAs, BBs, ACEIs, ARBs, CCBs, Vasodilators.</text>
+    <text x="705" y="730" font-size="16" font-weight="bold" fill="#0F2038">• Dedicated Clinical Case Scenarios</text>
+    <text x="705" y="760" font-size="15" fill="#475569">Diabetic CKD, African American isolated systolic, post-MI, young FMD.</text>
+    <text x="705" y="790" font-size="16" font-weight="bold" fill="#0F2038">• Trials &amp; Rational Adverse Event Switching</text>
+    <text x="705" y="820" font-size="15" fill="#475569">ALLHAT, SPRINT, ACCORD, ACCOMPLISH; managing cough, edema, rebound.</text>
+    <rect x="705" y="900" width="510" height="45" rx="6" fill="#EFF6FF"/>
+    <text x="720" y="928" font-size="14" font-weight="600" fill="#1E40AF">Core Focus: Tailored evidence-based drug selection and tolerance</text>
+
+    <!-- Domain 6 -->
+    <rect x="1280" y="590" width="560" height="380" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="1280" y="590" width="560" height="50" rx="10" fill="#0F2038"/>
+    <text x="1305" y="622" font-size="18" font-weight="bold" fill="#FFFFFF">DOMAIN 6: Crises &amp; Future Horizons</text>
+    <text x="1305" y="670" font-size="16" font-weight="bold" fill="#DC2626">• Resistant Hypertension Strategy</text>
+    <text x="1305" y="700" font-size="15" fill="#475569">Excluding pseudoresistance; Spironolactone as preferred 4th agent.</text>
+    <text x="1305" y="730" font-size="16" font-weight="bold" fill="#0F2038">• Hypertensive Urgency vs. Emergency</text>
+    <text x="1305" y="760" font-size="15" fill="#475569">Cerebral autoregulation safety rule: lower MAP by ≤25% over hours.</text>
+    <text x="1305" y="790" font-size="16" font-weight="bold" fill="#0F2038">• Intravenous Infusion Protocols</text>
+    <text x="1305" y="820" font-size="15" fill="#475569">Nicardipine, Labetalol, Nitroprusside, Nitroglycerin; emerging siRNA therapies.</text>
+    <rect x="1305" y="900" width="510" height="45" rx="6" fill="#FEF2F2"/>
+    <text x="1320" y="928" font-size="14" font-weight="600" fill="#991B1B">Core Focus: Critical care stabilization and future therapeutic frontiers</text>
+  </g>
+    <!-- Bottom Clinical Pearl Bar -->
+  <g id="bottom_pearl" data-pptx-bounds="25 990 1860 55">
+    <rect x="80" y="995" width="1760" height="46" rx="8" fill="#0F2038"/>
+    <rect x="80" y="995" width="12" height="46" rx="4" fill="#DC2626"/>
+    <text x="110" y="1024" font-size="15" fill="#FFFFFF">
+      <tspan font-weight="bold" fill="#FCA5A5">CLINICAL PRACTICE PEARL: </tspan>
+      <tspan fill="#F8FAFC">Mastering hypertension requires integrating upstream physiology with downstream target organ risk and tailored multi-drug prescribing.</tspan>
+    </text>
+  </g>
+</svg>

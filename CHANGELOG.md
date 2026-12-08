@@ -13,6 +13,9 @@
 - **All pages now use folder-style URLs:** `/nnotes/`, `/nnotes/privacy/` and `/privacy/` (each is an `index.html` in its own folder). Canonical/OG URLs, the sitemap, all navigation, README, CONTRIBUTING and About doc links were updated. No redirects were left behind. The Nnotes privacy URL in Google Play Console must be updated to `https://drnitz.com/nnotes/privacy/`.
 
 ### Added
+- **Hypertension masterclass** at `/anraksha/hypertension/`: a 30-slide, guideline-based clinical topic built from the `ppt-master` deck. Ships the downloadable `.pptx`, full written notes (`.md`) and the presenter clinical guide (`.md`), plus eight selected diagrams as accessible SVGs. Adds `MedicalWebPage`, `MedicalCondition`, `BreadcrumbList` and `FAQPage` structured data.
+- `llms.txt` at the site root mapping the site and the hypertension topic for AI answer engines; `robots.txt` now explicitly allows AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, Applebot-Extended).
+- Reusable topic/article styles in `assets/anraksha.css` (breadcrumb, prose, figure grid, data tables, FAQ list, download cards, byline, disclaimer) for future Anraksha topics.
 - `LICENSE` with MIT terms for this repo plus third-party attributions.
 - `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `.gitignore` and this changelog.
 - Page-specific social metadata, `og:image` on Nnotes, and a second privacy-policy cross-link in the footer.

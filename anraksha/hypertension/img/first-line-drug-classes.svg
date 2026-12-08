@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" data-pptx-page-role="content" font-family="Segoe UI, -apple-system, Arial, sans-serif">
+  <title>First-line antihypertensive drug classes</title>
+  <desc>Formulary table of thiazide diuretics, RAAS blockers and calcium channel blockers with mechanisms and contraindications.</desc>
+  <!-- Background Canvas -->
+  <rect width="1920" height="1080" fill="#F8FAFC"/>
+  <!-- Header Masthead -->
+  <g id="masthead" data-pptx-bounds="25 35 1860 135">
+    <rect x="80" y="45" width="220" height="30" rx="6" fill="#0F2038"/>
+    <text x="190" y="65" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.5">DRUG FORMULARY</text>
+    <text x="1840" y="67" font-size="16" font-weight="600" fill="#64748B" text-anchor="end">SLIDE 20 / 30</text>
+    
+    <text x="80" y="116" font-size="34" font-weight="bold" fill="#0F2038">Drug Formulary Table I: Diuretics &amp; Beta-Adrenergic Blockers</text>
+    <text x="80" y="148" font-size="18" font-weight="normal" fill="#475569">Comprehensive clinical reference: MOA, indications, precise contraindications, and side effects</text>
+    <line x1="80" y1="168" x2="1840" y2="168" stroke="#E2E8F0" stroke-width="1.5"/>
+  </g>
+  <!-- Content Area: Formulary Table I (Diuretics & Beta Blockers) -->
+  <g id="formulary_table_1" data-pptx-bounds="25 185 1860 795">
+    <!-- Master Table Outer Container -->
+    <rect x="80" y="195" width="1760" height="780" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+
+    <!-- Table Header Row -->
+    <rect x="80" y="195" width="1760" height="42" fill="#0F2038"/>
+    <text x="105" y="222" font-size="14" font-weight="bold" fill="#FFFFFF">DRUG CLASS &amp; AGENTS</text>
+    <text x="400" y="222" font-size="14" font-weight="bold" fill="#FFFFFF">MECHANISM OF ACTION (MOA)</text>
+    <text x="820" y="222" font-size="14" font-weight="bold" fill="#FFFFFF">CORE CLINICAL INDICATIONS</text>
+    <text x="1200" y="222" font-size="14" font-weight="bold" fill="#FFFFFF">PRECISE CONTRAINDICATIONS</text>
+    <text x="1540" y="222" font-size="14" font-weight="bold" fill="#FFFFFF">SIDE EFFECTS TO WATCH FOR</text>
+
+    <!-- Row 1: Thiazide Diuretics -->
+    <rect x="80" y="237" width="1760" height="145" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="105" y="265" font-size="15" font-weight="bold" fill="#0F2038">Thiazide &amp;</text>
+    <text x="105" y="285" font-size="15" font-weight="bold" fill="#0F2038">Thiazide-Like</text>
+    <text x="105" y="310" font-size="13" font-weight="bold" fill="#2563EB">Chlorthalidone (12.5–25 mg)</text>
+    <text x="105" y="330" font-size="13" fill="#334155">Hydrochlorothiazide (12.5–50 mg)</text>
+    <text x="105" y="350" font-size="13" fill="#334155">Indapamide (1.25–2.5 mg)</text>
+
+    <text x="400" y="265" font-size="14" fill="#334155">Inhibits Na+/Cl- cotransporter (NCCT)</text>
+    <text x="400" y="285" font-size="14" fill="#334155">in distal convoluted tubule (DCT).</text>
+    <text x="400" y="310" font-size="14" fill="#334155">Increases excretion of Na+, Cl-, and water.</text>
+    <text x="400" y="335" font-size="14" font-weight="bold" fill="#1E40AF">Long-term: Direct arteriolar vasodilation</text>
+    <text x="400" y="355" font-size="13" fill="#334155">via reduced vascular smooth muscle calcium.</text>
+
+    <text x="820" y="265" font-size="14" fill="#334155">• Essential hypertension (1st line).</text>
+    <text x="820" y="288" font-size="14" fill="#334155">• Elderly isolated systolic HTN.</text>
+    <text x="820" y="310" font-size="14" font-weight="bold" fill="#059669">• African American patients.</text>
+    <text x="820" y="333" font-size="14" fill="#334155">• Osteoporosis (reduces urinary</text>
+    <text x="820" y="353" font-size="13" fill="#334155">  calcium excretion; builds bone mass).</text>
+
+    <text x="1200" y="265" font-size="14" font-weight="bold" fill="#DC2626">• Anuria / Acute renal failure.</text>
+    <text x="1200" y="288" font-size="14" font-weight="bold" fill="#DC2626">• Severe active gout</text>
+    <text x="1200" y="308" font-size="13" fill="#7F1D1D">  (uric acid competition).</text>
+    <text x="1200" y="330" font-size="14" fill="#334155">• Severe sulfa allergy (relative).</text>
+    <text x="1200" y="353" font-size="14" font-weight="bold" fill="#991B1B">• eGFR &lt;30 mL/min (ineffective).</text>
+
+    <text x="1540" y="265" font-size="14" font-weight="bold" fill="#DC2626">• Hypokalemia &amp; Hyponatremia.</text>
+    <text x="1540" y="288" font-size="14" font-weight="bold" fill="#DC2626">• Hyperuricemia → Gout attacks.</text>
+    <text x="1540" y="310" font-size="14" fill="#334155">• Hyperglycemia (worsens DM).</text>
+    <text x="1540" y="333" font-size="14" fill="#334155">• Hyperlipidemia &amp; Hypercalcemia.</text>
+    <text x="1540" y="353" font-size="14" fill="#334155">• Erectile dysfunction.</text>
+
+    <!-- Row 2: Loop Diuretics -->
+    <rect x="80" y="382" width="1760" height="145" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="105" y="410" font-size="15" font-weight="bold" fill="#0F2038">Loop Diuretics</text>
+    <text x="105" y="435" font-size="13" font-weight="bold" fill="#2563EB">Furosemide (20–80 mg bid)</text>
+    <text x="105" y="455" font-size="13" fill="#334155">Torsemide (5–20 mg daily)</text>
+    <text x="105" y="475" font-size="13" fill="#334155">Bumetanide (0.5–2 mg daily)</text>
+    <text x="105" y="495" font-size="13" fill="#64748B">Ethacrynic acid (non-sulfa)</text>
+
+    <text x="400" y="410" font-size="14" fill="#334155">Inhibits Na+-K+-2Cl- cotransporter</text>
+    <text x="400" y="430" font-size="14" fill="#334155">(NKCC2) in thick ascending limb of Henle.</text>
+    <text x="400" y="455" font-size="14" fill="#334155">Abolishes medullary osmotic gradient,</text>
+    <text x="400" y="475" font-size="14" fill="#334155">causing massive natriuresis and diuresis.</text>
+    <text x="400" y="500" font-size="13" fill="#64748B">Short half-life: triggers post-diuretic Na+ rebound.</text>
+
+    <text x="820" y="410" font-size="14" font-weight="bold" fill="#059669">• eGFR &lt;30 mL/min (CKD Stage 4-5)</text>
+    <text x="820" y="430" font-size="13" fill="#065F46">  where thiazides lose effectiveness.</text>
+    <text x="820" y="455" font-size="14" fill="#334155">• Congestive heart failure (CHF).</text>
+    <text x="820" y="478" font-size="14" fill="#334155">• Pulmonary edema &amp; cirrhosis.</text>
+    <text x="820" y="500" font-size="14" fill="#334155">• Hypercalcemia crisis management.</text>
+
+    <text x="1200" y="410" font-size="14" font-weight="bold" fill="#DC2626">• Severe hypovolemia / shock.</text>
+    <text x="1200" y="433" font-size="14" font-weight="bold" fill="#DC2626">• Severe electrolyte depletion.</text>
+    <text x="1200" y="455" font-size="14" fill="#334155">• Anuria unresponsive to dose.</text>
+    <text x="1200" y="478" font-size="14" fill="#334155">• Hypersensitivity to sulfas</text>
+    <text x="1200" y="498" font-size="13" fill="#334155">  (Ethacrynic acid safe alternative).</text>
+
+    <text x="1540" y="410" font-size="14" font-weight="bold" fill="#DC2626">• Severe hypokalemic alkalosis.</text>
+    <text x="1540" y="433" font-size="14" font-weight="bold" fill="#DC2626">• Ototoxicity / Tinnitus / Deafness</text>
+    <text x="1540" y="453" font-size="13" fill="#7F1D1D">  (esp. with IV aminoglycosides).</text>
+    <text x="1540" y="475" font-size="14" fill="#334155">• Hypomagnesemia &amp; Hypocalcemia.</text>
+    <text x="1540" y="498" font-size="14" fill="#334155">• Prerenal azotemia / Dehydration.</text>
+
+    <!-- Row 3: MRAs -->
+    <rect x="80" y="527" width="1760" height="150" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="105" y="555" font-size="15" font-weight="bold" fill="#0F2038">Aldosterone</text>
+    <text x="105" y="575" font-size="15" font-weight="bold" fill="#0F2038">Antagonists (MRAs)</text>
+    <text x="105" y="600" font-size="13" font-weight="bold" fill="#DC2626">Spironolactone (25–100 mg)</text>
+    <text x="105" y="620" font-size="13" font-weight="bold" fill="#059669">Eplerenone (50–100 mg)</text>
+    <text x="105" y="640" font-size="13" fill="#334155">Finerenone (non-steroidal)</text>
+
+    <text x="400" y="555" font-size="14" fill="#334155">Competitive antagonist of mineralocorticoid</text>
+    <text x="400" y="575" font-size="14" fill="#334155">receptors in collecting duct principal cells.</text>
+    <text x="400" y="600" font-size="14" fill="#334155">Inhibits ENaC &amp; Na+/K+-ATPase synthesis.</text>
+    <text x="400" y="625" font-size="14" font-weight="bold" fill="#059669">Blocks myocardial &amp; vascular MR receptors,</text>
+    <text x="400" y="645" font-size="13" fill="#065F46">preventing cardiac fibrosis and LV remodeling.</text>
+
+    <text x="820" y="555" font-size="14" font-weight="bold" fill="#DC2626">• Resistant Hypertension</text>
+    <text x="820" y="575" font-size="13" font-weight="bold" fill="#DC2626">  (Undisputed Gold Standard 4th agent!).</text>
+    <text x="820" y="600" font-size="14" font-weight="bold" fill="#059669">• HFrEF (RALES: -30% mortality!).</text>
+    <text x="820" y="622" font-size="14" fill="#334155">• Primary Aldosteronism / Conn's.</text>
+    <text x="820" y="645" font-size="14" fill="#334155">• Post-MI with LV dysfunction (EPHESUS).</text>
+
+    <text x="1200" y="555" font-size="14" font-weight="bold" fill="#DC2626">• Baseline K+ &gt;5.0 mEq/L.</text>
+    <text x="1200" y="578" font-size="14" font-weight="bold" fill="#DC2626">• eGFR &lt;30 mL/min.</text>
+    <text x="1200" y="600" font-size="14" fill="#334155">• Severe renal impairment / AKI.</text>
+    <text x="1200" y="625" font-size="14" font-weight="bold" fill="#991B1B">• Addison's disease.</text>
+    <text x="1200" y="648" font-size="13" fill="#7F1D1D">• Caution with ACEI/ARB + K+ supps.</text>
+
+    <text x="1540" y="555" font-size="14" font-weight="bold" fill="#DC2626">• Life-Threatening Hyperkalemia</text>
+    <text x="1540" y="575" font-size="13" fill="#7F1D1D">  (monitor K+ at 1 wk, 4 wk, q3mo).</text>
+    <text x="1540" y="600" font-size="14" font-weight="bold" fill="#991B1B">• Painful Gynecomastia (~10%)</text>
+    <text x="1540" y="620" font-size="13" fill="#7F1D1D">  &amp; erectile dysfunction (Spironolactone).</text>
+    <text x="1540" y="642" font-size="14" font-weight="bold" fill="#059669">• Eplerenone avoids antiandrogen SEs!</text>
+
+    <!-- Row 4: Beta Blockers -->
+    <rect x="80" y="677" width="1760" height="295" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="105" y="705" font-size="15" font-weight="bold" fill="#0F2038">Beta-Adrenergic</text>
+    <text x="105" y="725" font-size="15" font-weight="bold" fill="#0F2038">Blockers (BBs)</text>
+    <text x="105" y="750" font-size="13" font-weight="bold" fill="#2563EB">Metoprolol Succinate (25–200 mg)</text>
+    <text x="105" y="770" font-size="13" fill="#334155">Atenolol (25–100 mg)</text>
+    <text x="105" y="790" font-size="13" font-weight="bold" fill="#059669">Carvedilol (α1+β 6.25–25 mg bid)</text>
+    <text x="105" y="810" font-size="13" fill="#334155">Labetalol (α1+β 100–400 mg bid)</text>
+    <text x="105" y="830" font-size="13" font-weight="bold" fill="#D97706">Nebivolol (β1 + NO 5–40 mg)</text>
+    <text x="105" y="850" font-size="13" fill="#64748B">Esmolol (IV ultrashort half-life)</text>
+
+    <text x="400" y="705" font-size="14" fill="#334155">1. Decreases cardiac output via negative</text>
+    <text x="400" y="725" font-size="14" fill="#334155">   chronotropic and inotropic actions (β1).</text>
+    <text x="400" y="750" font-size="14" fill="#334155">2. Inhibits renal juxtaglomerular renin release.</text>
+    <text x="400" y="775" font-size="14" fill="#334155">3. Central reduction of sympathetic outflow.</text>
+    <text x="400" y="800" font-size="14" font-weight="bold" fill="#059669">Vasodilating Beta-Blockers:</text>
+    <text x="400" y="820" font-size="14" fill="#065F46">• Carvedilol: Peripheral α1 receptor blockade.</text>
+    <text x="400" y="840" font-size="14" fill="#065F46">• Nebivolol: Endothelial nitric oxide stimulation.</text>
+    <text x="400" y="865" font-size="13" fill="#64748B">(Avoids cold extremities &amp; metabolic dyslipidemia).</text>
+
+    <text x="820" y="705" font-size="14" font-weight="bold" fill="#DC2626">• Post-Myocardial Infarction</text>
+    <text x="820" y="725" font-size="13" fill="#7F1D1D">  (reduces reinfarction and death).</text>
+    <text x="820" y="750" font-size="14" font-weight="bold" fill="#059669">• Heart Failure with Reduced EF</text>
+    <text x="820" y="770" font-size="13" fill="#065F46">  (Carvedilol, Metoprolol Succ, Bisoprolol).</text>
+    <text x="820" y="795" font-size="14" fill="#334155">• Angina Pectoris / Ischemic CAD.</text>
+    <text x="820" y="818" font-size="14" fill="#334155">• Atrial Fibrillation rate control.</text>
+    <text x="820" y="840" font-size="14" font-weight="bold" fill="#DC2626">• Acute Aortic Dissection (IV Esmolol).</text>
+    <text x="820" y="865" font-size="14" fill="#334155">• Migraine prophylaxis, essential tremor.</text>
+
+    <text x="1200" y="705" font-size="14" font-weight="bold" fill="#DC2626">• 2nd or 3rd Degree AV Block</text>
+    <text x="1200" y="725" font-size="13" fill="#7F1D1D">  (without functioning pacemaker).</text>
+    <text x="1200" y="750" font-size="14" font-weight="bold" fill="#DC2626">• Severe Bradycardia (&lt;50 bpm).</text>
+    <text x="1200" y="775" font-size="14" font-weight="bold" fill="#DC2626">• Cardiogenic shock / Decompensated</text>
+    <text x="1200" y="795" font-size="13" fill="#7F1D1D">  heart failure with pulmonary edema.</text>
+    <text x="1200" y="820" font-size="14" font-weight="bold" fill="#991B1B">• Severe Asthma / Active reactive airway</text>
+    <text x="1200" y="840" font-size="13" fill="#7F1D1D">  bronchospasm (non-selective BBs).</text>
+    <text x="1200" y="865" font-size="14" fill="#334155">• Cocaine toxicity / Pheo (unopposed α!).</text>
+
+    <text x="1540" y="705" font-size="14" font-weight="bold" fill="#DC2626">• Symptomatic Sinus Bradycardia.</text>
+    <text x="1540" y="728" font-size="14" fill="#334155">• Fatigue &amp; Exercise Intolerance.</text>
+    <text x="1540" y="750" font-size="14" font-weight="bold" fill="#DC2626">• Bronchospasm &amp; Wheezing.</text>
+    <text x="1540" y="775" font-size="14" font-weight="bold" fill="#991B1B">• MASKING HYPOGLYCEMIA:</text>
+    <text x="1540" y="795" font-size="13" fill="#7F1D1D">  Blunts diaphoresis/tremor/tachycardia</text>
+    <text x="1540" y="815" font-size="13" fill="#7F1D1D">  in insulin-treated diabetics!</text>
+    <text x="1540" y="838" font-size="14" fill="#334155">• Erectile Dysfunction &amp; Depression.</text>
+    <text x="1540" y="860" font-size="14" fill="#334155">• Raynaud's phenomenon / cold hands.</text>
+  </g>
+    <!-- Bottom Clinical Pearl Bar -->
+  <g id="bottom_pearl" data-pptx-bounds="25 990 1860 55">
+    <rect x="80" y="995" width="1760" height="46" rx="8" fill="#0F2038"/>
+    <rect x="80" y="995" width="12" height="46" rx="4" fill="#DC2626"/>
+    <text x="110" y="1024" font-size="15" fill="#FFFFFF">
+      <tspan font-weight="bold" fill="#FCA5A5">CLINICAL PRACTICE PEARL: </tspan>
+      <tspan fill="#F8FAFC">Chlorthalidone is roughly 1.5-2x more potent than hydrochlorothiazide with a 40-72 hour half-life, providing superior nocturnal blood pressure control.</tspan>
+    </text>
+  </g>
+</svg>

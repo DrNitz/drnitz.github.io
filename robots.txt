@@ -1,4 +1,32 @@
+# robots.txt — drnitz.com
+# All crawlers, including AI answer engines, are welcome to read and cite this site.
+
 User-agent: *
+Allow: /
+
+# Generative / AI answer engines (allowed on purpose for GEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://drnitz.com/sitemap.xml

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" data-pptx-page-role="content" font-family="Segoe UI, -apple-system, Arial, sans-serif">
+  <title>The renin-angiotensin-aldosterone system cascade</title>
+  <desc>Renin release from juxtaglomerular cells, angiotensin conversion, and divergent AT1R and AT2R signalling in hypertension.</desc>
+  <!-- Background Canvas -->
+  <rect width="1920" height="1080" fill="#F8FAFC"/>
+  <!-- Header Masthead -->
+  <g id="masthead" data-pptx-bounds="25 35 1860 135">
+    <rect x="80" y="45" width="220" height="30" rx="6" fill="#0F2038"/>
+    <text x="190" y="65" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.5">ENDOCRINE MECHANISMS</text>
+    <text x="1840" y="67" font-size="16" font-weight="600" fill="#64748B" text-anchor="end">SLIDE 07 / 30</text>
+    
+    <text x="80" y="116" font-size="34" font-weight="bold" fill="#0F2038">The RAAS Cascade: Juxtaglomerular Release to Receptor Signaling</text>
+    <text x="80" y="148" font-size="18" font-weight="normal" fill="#475569">The enzymatic axis, secretory triggers, and divergent signaling between AT1R and AT2R</text>
+    <line x1="80" y1="168" x2="1840" y2="168" stroke="#E2E8F0" stroke-width="1.5"/>
+  </g>
+  <!-- Content Area: The RAAS Cascade Flowchart -->
+  <g id="raas_flowchart" data-pptx-bounds="25 185 1860 795">
+    <!-- Top Step: Juxtaglomerular Secretory Triggers (3 Cards) -->
+    <rect x="80" y="195" width="1760" height="135" rx="10" fill="#0F2038"/>
+    <text x="110" y="225" font-size="16" font-weight="bold" fill="#38BDF8">THE 3 JUXTAGLOMERULAR RENIN SECRETORY TRIGGERS (AFFERENT ARTERIOLE):</text>
+    
+    <rect x="105" y="240" width="530" height="75" rx="6" fill="#1E293B" stroke="#334155"/>
+    <text x="125" y="265" font-size="15" font-weight="bold" fill="#F87171">1. Macula Densa NaCl Sensor</text>
+    <text x="125" y="295" font-size="14" fill="#94A3B8">Decreased NaCl flux in distal tubule signals low GFR → triggers renin release.</text>
+
+    <rect x="695" y="240" width="530" height="75" rx="6" fill="#1E293B" stroke="#334155"/>
+    <text x="715" y="265" font-size="15" font-weight="bold" fill="#60A5FA">2. Renal Baroreceptor Mechanism</text>
+    <text x="715" y="295" font-size="14" fill="#94A3B8">Decreased afferent arteriolar stretch (hypotension or stenosis) stimulating release.</text>
+
+    <rect x="1285" y="240" width="530" height="75" rx="6" fill="#1E293B" stroke="#334155"/>
+    <text x="1305" y="265" font-size="15" font-weight="bold" fill="#34D399">3. Renal Sympathetic Nerves</text>
+    <text x="1305" y="295" font-size="14" fill="#94A3B8">Direct activation of beta-1 adrenoreceptors on juxtaglomerular cells.</text>
+
+    <!-- Middle Flowchart: Enzymatic Conversion Steps -->
+    <rect x="80" y="345" width="1760" height="260" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    
+    <!-- Step 1: Renin -->
+    <rect x="110" y="365" width="340" height="215" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <rect x="110" y="365" width="340" height="36" rx="8" fill="#1E3A5F"/>
+    <text x="130" y="390" font-size="16" font-weight="bold" fill="#FFFFFF">1. PRORENIN → RENIN</text>
+    <text x="130" y="425" font-size="14" font-weight="bold" fill="#0F2038">• Source:</text>
+    <text x="195" y="425" font-size="14" fill="#334155">Juxtaglomerular (JG) cells.</text>
+    <text x="130" y="450" font-size="14" font-weight="bold" fill="#0F2038">• Nature:</text>
+    <text x="195" y="450" font-size="14" fill="#334155">Aspartyl protease enzyme.</text>
+    <text x="130" y="475" font-size="14" font-weight="bold" fill="#0F2038">• Rate-Limiting:</text>
+    <text x="240" y="475" font-size="14" fill="#334155">First &amp; rate-limiting</text>
+    <text x="130" y="495" font-size="14" fill="#334155">step of the entire RAAS axis.</text>
+    <text x="130" y="530" font-size="13" font-weight="bold" fill="#2563EB">Target of Aliskiren (DRI)</text>
+
+    <!-- Connector 1 -->
+    <text x="475" y="480" font-size="36" font-weight="bold" fill="#2563EB" text-anchor="middle">→</text>
+
+    <!-- Step 2: Angiotensinogen to Ang I -->
+    <rect x="500" y="365" width="370" height="215" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <rect x="500" y="365" width="370" height="36" rx="8" fill="#1E3A5F"/>
+    <text x="520" y="390" font-size="16" font-weight="bold" fill="#FFFFFF">2. ANGIOTENSINOGEN → ANG I</text>
+    <text x="520" y="425" font-size="14" font-weight="bold" fill="#0F2038">• Substrate:</text>
+    <text x="605" y="425" font-size="14" fill="#334155">Angiotensinogen (α2-globulin).</text>
+    <text x="520" y="450" font-size="14" font-weight="bold" fill="#0F2038">• Synthesis:</text>
+    <text x="605" y="450" font-size="14" fill="#334155">Constitutively made in liver.</text>
+    <text x="520" y="475" font-size="14" font-weight="bold" fill="#0F2038">• Cleavage:</text>
+    <text x="605" y="475" font-size="14" fill="#334155">Cleaved by Renin to produce</text>
+    <text x="520" y="495" font-size="14" font-weight="bold" fill="#2563EB">Angiotensin I (Decapeptide: 10 AA).</text>
+    <text x="520" y="530" font-size="13" fill="#64748B">Ang I has minimal intrinsic biologic activity.</text>
+
+    <!-- Connector 2 -->
+    <text x="895" y="480" font-size="36" font-weight="bold" fill="#2563EB" text-anchor="middle">→</text>
+
+    <!-- Step 3: ACE -->
+    <rect x="920" y="365" width="410" height="215" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <rect x="920" y="365" width="410" height="36" rx="8" fill="#1E3A5F"/>
+    <text x="940" y="390" font-size="16" font-weight="bold" fill="#FFFFFF">3. ACE CLEAVAGE: ANG I → ANG II</text>
+    <text x="940" y="425" font-size="14" font-weight="bold" fill="#0F2038">• Enzyme:</text>
+    <text x="1015" y="425" font-size="14" fill="#334155">Angiotensin-Converting Enzyme.</text>
+    <text x="940" y="450" font-size="14" font-weight="bold" fill="#0F2038">• Site:</text>
+    <text x="1015" y="450" font-size="14" fill="#334155">Vascular endothelium (esp. pulmonary).</text>
+    <text x="940" y="475" font-size="14" font-weight="bold" fill="#0F2038">• Dual Action:</text>
+    <text x="1040" y="475" font-size="14" fill="#334155">1. Removes 2 AA → Ang II (8 AA).</text>
+    <text x="1040" y="495" font-size="14" fill="#334155">2. Degrades vasodilatory Bradykinin!</text>
+    <text x="940" y="530" font-size="13" font-weight="bold" fill="#DC2626">Target of ACE Inhibitors (e.g. Lisinopril)</text>
+
+    <!-- Connector 3 -->
+    <text x="1355" y="480" font-size="36" font-weight="bold" fill="#2563EB" text-anchor="middle">→</text>
+
+    <!-- Step 4: Angiotensin II Active Octapeptide -->
+    <rect x="1380" y="365" width="430" height="215" rx="8" fill="#EFF6FF" stroke="#93C5FD"/>
+    <rect x="1380" y="365" width="430" height="36" rx="8" fill="#2563EB"/>
+    <text x="1400" y="390" font-size="16" font-weight="bold" fill="#FFFFFF">4. ANGIOTENSIN II (OCTAPEPTIDE)</text>
+    <text x="1400" y="425" font-size="14" font-weight="bold" fill="#1E40AF">• Primary Effector:</text>
+    <text x="1540" y="425" font-size="14" fill="#1E3A8A">Potent vasoconstrictor hormone.</text>
+    <text x="1400" y="450" font-size="14" font-weight="bold" fill="#1E40AF">• Short Half-Life:</text>
+    <text x="1540" y="450" font-size="14" fill="#1E3A8A">1–2 minutes in circulation.</text>
+    <text x="1400" y="475" font-size="14" font-weight="bold" fill="#1E40AF">• Degradation:</text>
+    <text x="1540" y="475" font-size="14" fill="#1E3A8A">By aminopeptidases to Ang III &amp; IV.</text>
+    <text x="1400" y="510" font-size="14" font-weight="bold" fill="#DC2626">• Divergence:</text>
+    <text x="1500" y="510" font-size="14" fill="#1E293B">Binds to two distinct G-protein receptors:</text>
+    <text x="1400" y="535" font-size="14" font-weight="bold" fill="#1E40AF">AT1 Receptor (Pressor) vs. AT2 Receptor (Protective)</text>
+
+    <!-- Bottom Split: AT1R vs AT2R Receptor Signaling -->
+    <!-- AT1 Receptor -->
+    <rect x="80" y="620" width="860" height="355" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="80" y="620" width="860" height="42" rx="10" fill="#DC2626"/>
+    <text x="105" y="648" font-size="17" font-weight="bold" fill="#FFFFFF">AT1 RECEPTOR (AT1R): PATHOPHYSIOLOGIC PRESSOR AXIS</text>
+
+    <text x="105" y="690" font-size="15" font-weight="bold" fill="#0F2038">• Gq-Protein Coupling → Phospholipase C → IP3 / DAG → Intracellular Calcium Surge</text>
+    
+    <rect x="105" y="705" width="810" height="250" rx="8" fill="#FEF2F2" stroke="#FCA5A5"/>
+    <text x="125" y="735" font-size="15" font-weight="bold" fill="#991B1B">Downstream Pathophysiologic Actions:</text>
+    <text x="125" y="765" font-size="14" fill="#1E293B">1. Arteriolar Vasoconstriction: Direct contraction of vascular smooth muscle (elevates PR).</text>
+    <text x="125" y="795" font-size="14" fill="#1E293B">2. Adrenal Cortex Stimulation: Stimulates aldosterone secretion in zona glomerulosa.</text>
+    <text x="125" y="825" font-size="14" fill="#1E293B">3. Renal Tubular Na+ Reabsorption: Direct proximal tubular Na+/H+ exchange stimulation.</text>
+    <text x="125" y="855" font-size="14" fill="#1E293B">4. Sympathetic Facilitation: Increases central sympathetic outflow and peripheral NE release.</text>
+    <text x="125" y="885" font-size="14" fill="#1E293B">5. Structural Remodeling: Acts as cellular mitogen → myocyte hypertrophy and matrix fibrosis.</text>
+    <text x="125" y="915" font-size="14" fill="#1E293B">6. Negative Feedback: Inhibits renal renin release from juxtaglomerular cells.</text>
+    <text x="125" y="940" font-size="13" font-weight="bold" fill="#DC2626">Directly Blocked by ARBs (e.g. Losartan, Valsartan)</text>
+
+    <!-- AT2 Receptor -->
+    <rect x="980" y="620" width="860" height="355" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="980" y="620" width="860" height="42" rx="10" fill="#059669"/>
+    <text x="1005" y="648" font-size="17" font-weight="bold" fill="#FFFFFF">AT2 RECEPTOR (AT2R): COUNTER-REGULATORY PROTECTIVE AXIS</text>
+
+    <text x="1005" y="690" font-size="15" font-weight="bold" fill="#0F2038">• Gi / Phosphatase Coupling → Nitric Oxide / Bradykinin / cGMP Activation</text>
+
+    <rect x="1005" y="705" width="810" height="250" rx="8" fill="#ECFDF5" stroke="#A7F3D0"/>
+    <text x="1025" y="735" font-size="15" font-weight="bold" fill="#065F46">Counter-Regulatory Protective Actions:</text>
+    <text x="1025" y="765" font-size="14" fill="#1E293B">1. Vasodilation: Stimulates endothelial nitric oxide (NO) and prostacyclin production.</text>
+    <text x="1025" y="795" font-size="14" fill="#1E293B">2. Natriuresis: Promotes renal sodium excretion, counteracting volume overload.</text>
+    <text x="1025" y="825" font-size="14" fill="#1E293B">3. Anti-Proliferative &amp; Apoptotic: Inhibits vascular smooth muscle cell proliferation.</text>
+    <text x="1025" y="855" font-size="14" fill="#1E293B">4. Anti-Fibrotic: Halts collagen deposition and adverse ventricular remodeling.</text>
+    <text x="1025" y="885" font-size="14" fill="#1E293B">5. Fetal &amp; Regenerative Role: Highly expressed in fetal tissue and injured adult vasculature.</text>
+    <text x="1025" y="920" font-size="14" font-weight="bold" fill="#047857">The ARB Therapeutic Synergy Advantage:</text>
+    <text x="1025" y="940" font-size="13" fill="#065F46">ARBs selectively block AT1R → circulating Ang II shunts to unblocked AT2R, augmenting vasodilation!</text>
+  </g>
+    <!-- Bottom Clinical Pearl Bar -->
+  <g id="bottom_pearl" data-pptx-bounds="25 990 1860 55">
+    <rect x="80" y="995" width="1760" height="46" rx="8" fill="#0F2038"/>
+    <rect x="80" y="995" width="12" height="46" rx="4" fill="#DC2626"/>
+    <text x="110" y="1024" font-size="15" fill="#FFFFFF">
+      <tspan font-weight="bold" fill="#FCA5A5">CLINICAL PRACTICE PEARL: </tspan>
+      <tspan fill="#F8FAFC">Local tissue RAAS operates independently in cardiac and vascular tissues as a paracrine growth factor driving remodeling and atherosclerosis.</tspan>
+    </text>
+  </g>
+</svg>

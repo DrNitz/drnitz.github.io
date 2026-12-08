@@ -23,7 +23,7 @@ Alternative title options (all within 30 characters, if a rename is ever conside
 
 ## Short description (max 80 characters)
 
-> Infinite canvas, on-device handwriting recognition, PDF annotation and 7 animated companions.
+> Infinite canvas, on-device handwriting, PDF annotation and 10 companions.
 
 ## Full description
 
@@ -35,8 +35,8 @@ Ultra-responsive stroke rendering with pressure sensitivity and smoothing. Custo
 **📄 PDF ANNOTATION & DIGITAL PLANNER**
 Import, read and annotate PDFs. Organize notebooks with folders. Fast vector rendering keeps panning and zooming smooth on large multi-page documents.
 
-**🐱 7 MOTIVATIONAL COMPANIONS**
-Choose from Student, Doctor, Teacher, Engineer, Designer, Lawyer or the N-notes Mascot. Animated companions provide playful quotes to keep you focused.
+**10 STUDY COMPANIONS**
+Choose from Doki the Doctor, Lesso the Student, Torque the Engineer, Vector the Artist, Clause the Lawyer, Inky the Octopus, Shelly the Turtle, Serena and Cat, Mochi the Kawaii Cat, and Beacon the Guard. Animated companions provide playful quotes to keep you focused.
 
 **🎨 MODERN PREMIUM DESIGN**
 A glassmorphism theme with 3D clay elements, vibrant accents, smooth rounded selection boxes, and fully customizable floating or dockable toolbars.

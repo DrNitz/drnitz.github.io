@@ -50,7 +50,7 @@ Transform messy handwriting into neat digital text effortlessly!
 ---
 
 ## 6. 3D Companion Mascots 🤖
-Keep study sessions engaging with 7 profession companions (Student, Doctor, Teacher, Engineer, Designer, Lawyer and the N-notes Mascot). Mascots hang on your canvas or toolbar and provide motivational quotes when tapped!
+Keep study sessions engaging with 10 companions (Doki, Lesso, Torque, Vector, Clause, Inky, Shelly, Serena, Mochi and Beacon). Mascots hang on your canvas or toolbar and provide quotes when tapped.
 
 ---
 

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" data-pptx-page-role="content" font-family="Segoe UI, -apple-system, Arial, sans-serif">
+  <title>2017 ACC/AHA pharmacotherapy algorithm</title>
+  <desc>When to start drug therapy by cardiovascular risk and blood pressure stage, and the dual-agent principle.</desc>
+  <!-- Background Canvas -->
+  <rect width="1920" height="1080" fill="#F8FAFC"/>
+  <!-- Header Masthead -->
+  <g id="masthead" data-pptx-bounds="25 35 1860 135">
+    <rect x="80" y="45" width="220" height="30" rx="6" fill="#0F2038"/>
+    <text x="190" y="65" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.5">GUIDELINE FRAMEWORK</text>
+    <text x="1840" y="67" font-size="16" font-weight="600" fill="#64748B" text-anchor="end">SLIDE 19 / 30</text>
+    
+    <text x="80" y="116" font-size="34" font-weight="bold" fill="#0F2038">2017 ACC/AHA Pharmacotherapy Guidelines &amp; Treatment Targets</text>
+    <text x="80" y="148" font-size="18" font-weight="normal" fill="#475569">ASCVD risk stratification, blood pressure goals, age exceptions, and the dual-agent principle</text>
+    <line x1="80" y1="168" x2="1840" y2="168" stroke="#E2E8F0" stroke-width="1.5"/>
+  </g>
+  <!-- Content Area: ACC/AHA Guidelines & Targets -->
+  <g id="acc_aha_guidelines" data-pptx-bounds="25 185 1860 795">
+    <!-- Top Guideline Table: Indications for Drug Initiation (Table 277-8) -->
+    <rect x="80" y="195" width="1760" height="355" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="80" y="195" width="1760" height="42" rx="10" fill="#0F2038"/>
+    <text x="105" y="223" font-size="16" font-weight="bold" fill="#FFFFFF">INDICATIONS FOR INITIATING ANTIHYPERTENSIVE DRUG THERAPY (TABLE 277-8)</text>
+
+    <!-- Table Header Row -->
+    <rect x="105" y="250" width="1710" height="40" fill="#1E3A5F"/>
+    <text x="130" y="275" font-size="15" font-weight="bold" fill="#FFFFFF">CLINICAL SCENARIO / CARDIOVASCULAR RISK PROFILE</text>
+    <text x="750" y="275" font-size="15" font-weight="bold" fill="#FFFFFF">BP THRESHOLD</text>
+    <text x="1050" y="275" font-size="15" font-weight="bold" fill="#FFFFFF">MANDATORY INITIAL ACTION</text>
+    <text x="1450" y="275" font-size="15" font-weight="bold" fill="#FFFFFF">BP TARGET GOAL</text>
+
+    <!-- Row 1: Secondary Prevention -->
+    <rect x="105" y="295" width="1710" height="50" fill="#FEF2F2" stroke="#FCA5A5"/>
+    <rect x="105" y="295" width="8" height="50" fill="#DC2626"/>
+    <text x="130" y="326" font-size="15" font-weight="bold" fill="#991B1B">1. Secondary Prevention • Clinical CVD Present</text>
+    <text x="130" y="342" font-size="12" fill="#7F1D1D">(Previous MI, stable/unstable angina, CHF, stroke, TIA, or PAD)</text>
+    <text x="750" y="326" font-size="15" font-weight="bold" fill="#DC2626">≥ 130 / 80 mmHg</text>
+    <text x="1050" y="326" font-size="15" font-weight="bold" fill="#1E293B">Immediate Pharmacotherapy + Lifestyle</text>
+    <text x="1450" y="326" font-size="16" font-weight="bold" fill="#059669">&lt; 130 / 80 mmHg</text>
+
+    <!-- Row 2: High Risk Primary Prevention -->
+    <rect x="105" y="352" width="1710" height="50" fill="#FFFBEB" stroke="#FDE68A"/>
+    <rect x="105" y="352" width="8" height="50" fill="#F59E0B"/>
+    <text x="130" y="383" font-size="15" font-weight="bold" fill="#B45309">2. Primary Prevention • High Risk (10-yr ASCVD ≥10%)</text>
+    <text x="130" y="399" font-size="12" fill="#78350F">(Also includes all patients with Diabetes Mellitus or CKD)</text>
+    <text x="750" y="383" font-size="15" font-weight="bold" fill="#D97706">≥ 130 / 80 mmHg</text>
+    <text x="1050" y="383" font-size="15" font-weight="bold" fill="#1E293B">Immediate Pharmacotherapy + Lifestyle</text>
+    <text x="1450" y="383" font-size="16" font-weight="bold" fill="#059669">&lt; 130 / 80 mmHg</text>
+
+    <!-- Row 3: Low Risk Primary Prevention -->
+    <rect x="105" y="409" width="1710" height="50" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <rect x="105" y="409" width="8" height="50" fill="#3B82F6"/>
+    <text x="130" y="440" font-size="15" font-weight="bold" fill="#1E40AF">3. Primary Prevention • Low Risk (10-yr ASCVD &lt;10%)</text>
+    <text x="130" y="456" font-size="12" fill="#1E3A8A">(No clinical CVD, no diabetes, no CKD, low Framingham score)</text>
+    <text x="750" y="440" font-size="15" font-weight="bold" fill="#2563EB">≥ 140 / 90 mmHg</text>
+    <text x="1050" y="440" font-size="15" fill="#334155">3–6 Months Trial of Lifestyle; add Drug if not at goal</text>
+    <text x="1450" y="440" font-size="16" font-weight="bold" fill="#059669">&lt; 130 / 80 mmHg</text>
+
+    <!-- Row 4: Stage 1 Low Risk -->
+    <rect x="105" y="466" width="1710" height="45" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="130" y="493" font-size="15" font-weight="bold" fill="#0F2038">4. Stage 1 HTN (130-139 / 80-89) • Low Risk (ASCVD &lt;10%)</text>
+    <text x="750" y="493" font-size="15" fill="#64748B">130–139 / 80–89 mmHg</text>
+    <text x="1050" y="493" font-size="15" fill="#334155">Nonpharmacologic lifestyle therapy alone; reassess in 3–6 mo</text>
+    <text x="1450" y="493" font-size="16" font-weight="bold" fill="#059669">&lt; 130 / 80 mmHg</text>
+
+    <text x="105" y="535" font-size="13" fill="#64748B">Note: 10-year ASCVD risk calculated via ACC/AHA Pooled Cohort Equations incorporating age, sex, race, cholesterol, SBP, diabetes, and smoking.</text>
+
+    <!-- Bottom 3 Columns: Target Exceptions & Combination Strategy -->
+    <!-- Column 1: Universal <130/80 Target -->
+    <rect x="80" y="575" width="560" height="400" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="80" y="575" width="560" height="42" rx="10" fill="#059669"/>
+    <text x="105" y="603" font-size="16" font-weight="bold" fill="#FFFFFF">THE UNIVERSAL &lt;130/80 mmHg GOAL</text>
+
+    <text x="105" y="645" font-size="15" font-weight="bold" fill="#059669">• SPRINT Trial Paradigm Shift:</text>
+    <text x="105" y="670" font-size="14" fill="#334155">Intensive systolic target (&lt;120 mmHg) reduced composite</text>
+    <text x="105" y="690" font-size="14" fill="#334155">cardiovascular events and all-cause mortality by 25%!</text>
+
+    <rect x="105" y="715" width="510" height="150" rx="8" fill="#ECFDF5" stroke="#A7F3D0"/>
+    <text x="125" y="745" font-size="15" font-weight="bold" fill="#065F46">Applies Across All High-Risk Subsets:</text>
+    <text x="125" y="775" font-size="14" fill="#065F46">• Known Coronary Artery Disease &amp; Angina</text>
+    <text x="125" y="800" font-size="14" fill="#065F46">• Diabetes Mellitus (improves microvascular outcomes)</text>
+    <text x="125" y="825" font-size="14" fill="#065F46">• Chronic Kidney Disease (slows proteinuria &amp; GFR loss)</text>
+    <text x="125" y="850" font-size="14" fill="#065F46">• Ambulatory Community-Dwelling Adults ≥65 years</text>
+
+    <text x="105" y="890" font-size="14" font-weight="bold" fill="#0F2038">Reassessment Schedule:</text>
+    <text x="105" y="915" font-size="14" fill="#334155">Recheck BP and electrolytes/Cr within 2 to 4 weeks of</text>
+    <text x="105" y="935" font-size="14" fill="#334155">initiating or titrating any new antihypertensive medication.</text>
+
+    <!-- Column 2: Exceptions to Standard Target -->
+    <rect x="680" y="575" width="560" height="400" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="680" y="575" width="560" height="42" rx="10" fill="#DC2626"/>
+    <text x="705" y="603" font-size="16" font-weight="bold" fill="#FFFFFF">CRUCIAL CLINICAL TARGET EXCEPTIONS</text>
+
+    <!-- Exception 1: Age >80 -->
+    <rect x="705" y="635" width="510" height="150" rx="8" fill="#FEF2F2" stroke="#FCA5A5"/>
+    <text x="725" y="665" font-size="15" font-weight="bold" fill="#991B1B">Exception 1: Very Elderly (&gt;80 Years of Age)</text>
+    <text x="725" y="695" font-size="14" fill="#1E293B">• Individualized, gradual reduction.</text>
+    <text x="725" y="720" font-size="14" font-weight="bold" fill="#DC2626">• SBP Target: 130 – 150 mmHg (HYVET trial).</text>
+    <text x="725" y="745" font-size="14" fill="#1E293B">• Avoid aggressive lowering below 130 mmHg to prevent</text>
+    <text x="725" y="765" font-size="14" fill="#1E293B">  orthostatic syncope, mechanical falls, and acute renal decline.</text>
+
+    <!-- Exception 2: Acute Stroke -->
+    <rect x="705" y="805" width="510" height="150" rx="8" fill="#FFFBEB" stroke="#FDE68A"/>
+    <text x="725" y="835" font-size="15" font-weight="bold" fill="#B45309">Exception 2: Acute Ischemic Stroke</text>
+    <text x="725" y="865" font-size="14" fill="#78350F">• Maintain Permissive Hypertension for first 48–72 hours.</text>
+    <text x="725" y="890" font-size="14" fill="#78350F">• Do NOT lower BP unless SBP &gt;220 OR DBP &gt;120 mmHg.</text>
+    <text x="725" y="915" font-size="14" font-weight="bold" fill="#92400E">• If IV Alteplase / Thrombectomy indicated: Target &lt;185/110</text>
+    <text x="725" y="935" font-size="14" fill="#78350F">  prior to infusion and &lt;180/105 for 24 hours post-tPA.</text>
+
+    <!-- Column 3: The Combination Principle -->
+    <rect x="1280" y="575" width="560" height="400" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="1280" y="575" width="560" height="42" rx="10" fill="#1E3A5F"/>
+    <text x="1305" y="603" font-size="16" font-weight="bold" fill="#FFFFFF">THE DUAL COMBINATION PRINCIPLE</text>
+
+    <text x="1305" y="645" font-size="15" font-weight="bold" fill="#2563EB">• The Efficacy Ceiling of Monotherapy:</text>
+    <text x="1305" y="670" font-size="14" fill="#334155">Standard-dose monotherapy lowers BP by only 8–10 / 4–7 mmHg.</text>
+    <text x="1305" y="695" font-size="14" fill="#334155">Doubling the drug dose achieves only ~2 mmHg additional SBP drop</text>
+    <text x="1305" y="715" font-size="14" fill="#334155">while multiplying adverse effects exponentially!</text>
+
+    <rect x="1305" y="735" width="510" height="110" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="1325" y="765" font-size="15" font-weight="bold" fill="#1E40AF">Stage 2 HTN Guideline Mandate:</text>
+    <text x="1325" y="790" font-size="14" fill="#1E3A8A">If baseline BP is ≥140/90 mmHg (or &gt;20/10 mmHg above goal):</text>
+    <text x="1325" y="815" font-size="14" font-weight="bold" fill="#DC2626">INITIATE THERAPY WITH 2 FIRST-LINE AGENTS OF DIFFERENT CLASSES!</text>
+
+    <rect x="1305" y="860" width="510" height="95" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="1325" y="890" font-size="15" font-weight="bold" fill="#0F2038">Preferred First-Line Combinations:</text>
+    <text x="1325" y="915" font-size="14" fill="#334155">• ACEI / ARB + Dihydropyridine CCB (ACCOMPLISH gold standard)</text>
+    <text x="1325" y="935" font-size="14" fill="#334155">• ACEI / ARB + Thiazide Diuretic (Chlorthalidone)</text>
+  </g>
+    <!-- Bottom Clinical Pearl Bar -->
+  <g id="bottom_pearl" data-pptx-bounds="25 990 1860 55">
+    <rect x="80" y="995" width="1760" height="46" rx="8" fill="#0F2038"/>
+    <rect x="80" y="995" width="12" height="46" rx="4" fill="#DC2626"/>
+    <text x="110" y="1024" font-size="15" fill="#FFFFFF">
+      <tspan font-weight="bold" fill="#FCA5A5">CLINICAL PRACTICE PEARL: </tspan>
+      <tspan fill="#F8FAFC">For Stage 2 hypertension (&gt;20/10 mmHg above goal), initiate therapy simultaneously with TWO first-line agents of different classes; monotherapy rarely succeeds.</tspan>
+    </text>
+  </g>
+</svg>

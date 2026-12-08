@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" data-pptx-page-role="content" font-family="Segoe UI, -apple-system, Arial, sans-serif">
+  <title>Blood pressure classification and out-of-office monitoring</title>
+  <desc>2017 ACC/AHA adult blood pressure categories with ambulatory and home monitoring thresholds.</desc>
+  <!-- Background Canvas -->
+  <rect width="1920" height="1080" fill="#F8FAFC"/>
+  <!-- Header Masthead -->
+  <g id="masthead" data-pptx-bounds="25 35 1860 135">
+    <rect x="80" y="45" width="220" height="30" rx="6" fill="#0F2038"/>
+    <text x="190" y="65" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.5">CLASSIFICATION &amp; WORKUP</text>
+    <text x="1840" y="67" font-size="16" font-weight="600" fill="#64748B" text-anchor="end">SLIDE 13 / 30</text>
+    
+    <text x="80" y="116" font-size="34" font-weight="bold" fill="#0F2038">Blood Pressure Classification &amp; The Out-of-Office Paradigm</text>
+    <text x="80" y="148" font-size="18" font-weight="normal" fill="#475569">2017 ACC/AHA criteria, ambulatory monitoring, white coat hypertension, and masked hypertension</text>
+    <line x1="80" y1="168" x2="1840" y2="168" stroke="#E2E8F0" stroke-width="1.5"/>
+  </g>
+  <!-- Content Area: Classification & ABPM -->
+  <g id="classification_abpm" data-pptx-bounds="25 185 1860 795">
+    <!-- Top Classification Table Card -->
+    <rect x="80" y="195" width="1760" height="340" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="80" y="195" width="1760" height="42" rx="10" fill="#0F2038"/>
+    <text x="105" y="223" font-size="16" font-weight="bold" fill="#FFFFFF">2017 ACC/AHA ADULT BLOOD PRESSURE CLASSIFICATION TABLE</text>
+
+    <!-- Table Header Row -->
+    <rect x="105" y="250" width="1710" height="40" fill="#1E3A5F"/>
+    <text x="130" y="275" font-size="15" font-weight="bold" fill="#FFFFFF">BP CATEGORY</text>
+    <text x="430" y="275" font-size="15" font-weight="bold" fill="#FFFFFF">SYSTOLIC BP (mmHg)</text>
+    <text x="730" y="275" font-size="15" font-weight="bold" fill="#FFFFFF">RELATION</text>
+    <text x="890" y="275" font-size="15" font-weight="bold" fill="#FFFFFF">DIASTOLIC BP (mmHg)</text>
+    <text x="1230" y="275" font-size="15" font-weight="bold" fill="#FFFFFF">RECOMMENDED CLINICAL MANAGEMENT</text>
+
+    <!-- Row 1: Normal -->
+    <rect x="105" y="295" width="1710" height="48" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <rect x="105" y="295" width="8" height="48" fill="#10B981"/>
+    <text x="130" y="325" font-size="16" font-weight="bold" fill="#059669">NORMAL</text>
+    <text x="430" y="325" font-size="16" font-weight="bold" fill="#1E293B">&lt; 120</text>
+    <text x="730" y="325" font-size="15" font-weight="bold" fill="#64748B">AND</text>
+    <text x="890" y="325" font-size="16" font-weight="bold" fill="#1E293B">&lt; 80</text>
+    <text x="1230" y="325" font-size="15" fill="#334155">Promote optimal lifestyle habits; re-evaluate blood pressure annually.</text>
+
+    <!-- Row 2: Elevated -->
+    <rect x="105" y="348" width="1710" height="48" fill="#FFFBEB" stroke="#FDE68A"/>
+    <rect x="105" y="348" width="8" height="48" fill="#F59E0B"/>
+    <text x="130" y="378" font-size="16" font-weight="bold" fill="#D97706">ELEVATED</text>
+    <text x="430" y="378" font-size="16" font-weight="bold" fill="#1E293B">120 – 129</text>
+    <text x="730" y="378" font-size="15" font-weight="bold" fill="#64748B">AND</text>
+    <text x="890" y="378" font-size="16" font-weight="bold" fill="#1E293B">&lt; 80</text>
+    <text x="1230" y="378" font-size="15" fill="#334155">Nonpharmacologic lifestyle therapy (DASH, weight, salt); re-assess in 3–6 months.</text>
+
+    <!-- Row 3: Stage 1 -->
+    <rect x="105" y="401" width="1710" height="48" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <rect x="105" y="401" width="8" height="48" fill="#3B82F6"/>
+    <text x="130" y="431" font-size="16" font-weight="bold" fill="#2563EB">STAGE 1 HTN</text>
+    <text x="430" y="431" font-size="16" font-weight="bold" fill="#1E293B">130 – 139</text>
+    <text x="730" y="431" font-size="15" font-weight="bold" fill="#DC2626">OR</text>
+    <text x="890" y="431" font-size="16" font-weight="bold" fill="#1E293B">80 – 89</text>
+    <text x="1230" y="431" font-size="15" fill="#334155">Calculate 10-yr ASCVD risk: If ≥10% or known CVD/DM/CKD → Initiate 1 Drug; else lifestyle.</text>
+
+    <!-- Row 4: Stage 2 -->
+    <rect x="105" y="454" width="1710" height="48" fill="#FEF2F2" stroke="#FCA5A5"/>
+    <rect x="105" y="454" width="8" height="48" fill="#EF4444"/>
+    <text x="130" y="484" font-size="16" font-weight="bold" fill="#DC2626">STAGE 2 HTN</text>
+    <text x="430" y="484" font-size="16" font-weight="bold" fill="#1E293B">≥ 140</text>
+    <text x="730" y="484" font-size="15" font-weight="bold" fill="#DC2626">OR</text>
+    <text x="890" y="484" font-size="16" font-weight="bold" fill="#1E293B">≥ 90</text>
+    <text x="1230" y="484" font-size="15" font-weight="bold" fill="#991B1B">Initiate 2 Antihypertensive Agents of different classes + comprehensive lifestyle modifications.</text>
+
+    <text x="105" y="522" font-size="13" fill="#64748B">Requirement: Based on the average of ≥2 careful readings obtained on ≥2 separate clinical occasions. Stage categorized by higher individual reading.</text>
+
+    <!-- Bottom Split Panel: In-Office Protocol vs. Out-of-Office ABPM -->
+    <!-- Left Bottom: In-Office Measurement Rigor -->
+    <rect x="80" y="555" width="860" height="420" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="80" y="555" width="860" height="42" rx="10" fill="#0F2038"/>
+    <text x="105" y="583" font-size="16" font-weight="bold" fill="#FFFFFF">RIGOROUS IN-OFFICE BLOOD PRESSURE MEASUREMENT PROTOCOL</text>
+
+    <rect x="105" y="615" width="810" height="150" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="125" y="645" font-size="15" font-weight="bold" fill="#0F2038">The 5 Rules of Accurate Cuff Measurement:</text>
+    <text x="125" y="670" font-size="14" fill="#334155">1. Patient Rest: Seated quietly for ≥5 minutes in chair with back supported and feet flat on floor.</text>
+    <text x="125" y="695" font-size="14" fill="#334155">2. Avoid Stimulants: No caffeine, exercise, or smoking for ≥30 minutes prior to measurement.</text>
+    <text x="125" y="720" font-size="14" fill="#334155">3. Bladder Status: Ensure urinary bladder is completely empty (distended bladder raises SBP by 10–15 mmHg).</text>
+    <text x="125" y="745" font-size="14" fill="#334155">4. Cuff Sizing: Bladder length ≥80% and width ≥40% of arm circumference; arm supported at heart level.</text>
+
+    <rect x="105" y="780" width="810" height="175" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="125" y="810" font-size="15" font-weight="bold" fill="#1E40AF">Bilateral Arm Check &amp; Osler's Maneuver:</text>
+    <text x="125" y="840" font-size="14" fill="#1E3A8A">• Initial Visit: Always check BP in BOTH arms. Difference &gt;15 mmHg indicates subclavian artery</text>
+    <text x="125" y="860" font-size="14" fill="#1E3A8A">  stenosis, coarctation, or aortic dissection. Always use the arm with the HIGHER reading.</text>
+    <text x="125" y="890" font-size="14" font-weight="bold" fill="#DC2626">• Pseudohypertension (Osler's Maneuver):</text>
+    <text x="125" y="915" font-size="14" fill="#1E293B">In elderly patients with severe calcified radial/brachial arteries, radial pulse remains palpable</text>
+    <text x="125" y="935" font-size="14" fill="#1E293B">even after cuff is inflated above systolic pressure (positive Osler's sign; cuff overestimates true BP).</text>
+
+    <!-- Right Bottom: ABPM, White Coat & Masked HTN -->
+    <rect x="980" y="555" width="860" height="420" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="980" y="555" width="860" height="42" rx="10" fill="#0F2038"/>
+    <text x="1005" y="583" font-size="16" font-weight="bold" fill="#FFFFFF">AMBULATORY MONITORING: WHITE COAT &amp; MASKED HYPERTENSION</text>
+
+    <!-- White Coat vs Masked Comparison -->
+    <rect x="1005" y="615" width="390" height="175" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="1025" y="645" font-size="16" font-weight="bold" fill="#1E40AF">White Coat HTN (15–20%)</text>
+    <text x="1025" y="675" font-size="14" fill="#1E3A8A">• Office BP: ≥130/80 mmHg</text>
+    <text x="1025" y="700" font-size="14" fill="#1E3A8A">• Daytime ABPM: &lt;130/80 mmHg</text>
+    <text x="1025" y="725" font-size="14" fill="#1E3A8A">• Driven by acute anxiety/sympathetic surge.</text>
+    <text x="1025" y="750" font-size="14" font-weight="bold" fill="#059669">Cardiovascular Risk:</text>
+    <text x="1025" y="770" font-size="13" fill="#065F46">Similar to true normotensive patients.</text>
+
+    <rect x="1415" y="615" width="400" height="175" rx="8" fill="#FEF2F2" stroke="#FCA5A5"/>
+    <text x="1435" y="645" font-size="16" font-weight="bold" fill="#DC2626">Masked HTN (10–30%)</text>
+    <text x="1435" y="675" font-size="14" fill="#7F1D1D">• Office BP: &lt;130/80 mmHg (Normal!)</text>
+    <text x="1435" y="700" font-size="14" fill="#7F1D1D">• Daytime ABPM: ≥130/80 mmHg</text>
+    <text x="1435" y="725" font-size="14" fill="#7F1D1D">• Common in smokers, diabetics, work stress.</text>
+    <text x="1435" y="750" font-size="14" font-weight="bold" fill="#DC2626">Cardiovascular Risk:</text>
+    <text x="1435" y="770" font-size="13" font-weight="bold" fill="#991B1B">2× HIGHER; identical to sustained HTN!</text>
+
+    <!-- Nocturnal Dipping Box -->
+    <rect x="1005" y="805" width="810" height="150" rx="8" fill="#FFFBEB" stroke="#FDE68A"/>
+    <text x="1025" y="835" font-size="16" font-weight="bold" fill="#B45309">Nocturnal Blood Pressure Dipping Patterns:</text>
+    <text x="1025" y="865" font-size="14" fill="#78350F">• Normal Dipper: Blood pressure drops by 10% to 20% during sleep.</text>
+    <text x="1025" y="890" font-size="14" font-weight="bold" fill="#92400E">• Non-Dipper (&lt;10% drop) or Reverse Dipper (Nocturnal Rise):</text>
+    <text x="1025" y="910" font-size="14" fill="#78350F">  Caused by autonomic neuropathy, sleep apnea, CKD, or volume overload.</text>
+    <text x="1025" y="935" font-size="14" font-weight="bold" fill="#DC2626">  Strongest independent predictor of stroke, myocardial infarction, and cardiovascular mortality.</text>
+  </g>
+    <!-- Bottom Clinical Pearl Bar -->
+  <g id="bottom_pearl" data-pptx-bounds="25 990 1860 55">
+    <rect x="80" y="995" width="1760" height="46" rx="8" fill="#0F2038"/>
+    <rect x="80" y="995" width="12" height="46" rx="4" fill="#DC2626"/>
+    <text x="110" y="1024" font-size="15" fill="#FFFFFF">
+      <tspan font-weight="bold" fill="#FCA5A5">CLINICAL PRACTICE PEARL: </tspan>
+      <tspan fill="#F8FAFC">Masked hypertension carries a cardiovascular event risk equivalent to sustained hypertension; only ambulatory blood pressure monitoring can detect it.</tspan>
+    </text>
+  </g>
+</svg>
