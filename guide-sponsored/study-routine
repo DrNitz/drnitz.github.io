@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Building a Study Routine: Practical Habits for Long Study Duration</title>
+<meta name="description" content="Simple, practical tips for building a study routine you can Follow: planning your week, testing yourself, reviewing over time, and taking breaks that help.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1c1c1c;
+    --muted: #6b6b6b;
+    --accent: #2f5d50;
+    --rule: #e7e7e7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141414;
+      --fg: #e6e6e6;
+      --muted: #9a9a9a;
+      --accent: #7fc4b0;
+      --rule: #2b2b2b;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.75;
+  }
+  main {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 3rem 1.25rem 4rem;
+  }
+  h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    margin: 0 0 0.75rem;
+  }
+  h2 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.35;
+    margin: 2.5rem 0 0.5rem;
+  }
+  p { margin: 0 0 1.1rem; }
+  .byline {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-bottom: 2rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  ul { margin: 0 0 1.25rem; padding-left: 1.25rem; }
+  li { margin-bottom: 0.4rem; }
+  a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+    text-decoration-thickness: 1px;
+  }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  @media (max-width: 480px) {
+    main { padding-top: 2rem; }
+    h1 { font-size: 1.6rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+<article>
+<h1>Building a Study Routine: Practical Habits for Long Study Duration</h1>
+<p class="byline">By Dr.Nitz</p>
+
+<p>Most students start a longterm plan with a detailed timetable. But by week 3, it has fallen apart. The problem is usually not motivation. it is consistency and dedication.</p>
+
+<p>This post lists a few habits that many students find easy to follow over months and years.They are small choices you repeat day by day, and they add up.</p>
+
+<h2>1. Plan around your Everday Routine </h2>
+<p>Write down the fixed parts of your week first: classes, travel, meals, family commitments, and anything else that cannot move. The time left is your real study time. Plan inside that space. Do not pretend you have eight free hours every day.</p>
+<p>Pick two or three study sessions each week, even on busy days. A short session you actually do is better than a long one you keep skipping.</p>
+
+<h2>2. Test yourself instead of rereading</h2>
+<p>Rereading notes feels productive because the material looks familiar. But familiar is not the same as being able to recall it on your own. Close the book and try to explain a topic from memory, answer practice questions, or draw a diagram without looking. You will find gaps much faster.</p>
+<ul>
+  <li>Turn headings in your notes into questions and answer them aloud.</li>
+  <li>Sketch a process or concept on blank paper from scratch.</li>
+  <li>Teach a topic to a classmate, or to an imaginary one.</li>
+</ul>
+
+<h2>3. Review over time</h2>
+<p>Do not mug up a topic once. Come back to it a few days later, then a week later, then a few weeks later. Each review can be short. Flashcard apps and calendar reminders both work. The goal is to see the material several times over a longer stretch, not many times in one night.</p>
+
+<h2>4. Keep a short log after each session</h2>
+<p>At the end of each study session, write two lines: what you covered and what felt shaky. Next time you sit down, you know where to start. You skip the ten minutes of wondering what to do first. Over a term, the log also shows you where your time went.</p>
+
+<h2>5. Take breaks that reset you</h2>
+<p>Breaks work best when they are a real change of scene. Scrolling the same feeds you use all day leaves you more scattered. Step outside, stretch, make a drink, or look at something unrelated to your coursework. It is easier to come back focused.</p>
+<p>When your mind needs a different kind of input, browsing something unrelated to your studies, like  <a href="https://ajprworld.com/">Building your digital presence</a>, can help you step away for a few minutes before you return to your notes.</p>
+
+<h2>6. Check the routine itself</h2>
+<p>Once a month, spend ten minutes on three questions: What worked? What did I keep avoiding? What one change would make next month easier? Treat your routine as something you adjust, not something you pass or fail. Small changes, made often, keep a plan alive longer than a rigid one. Can Use apps Like   <a href="https://play.google.com/store/apps/details?id=com.drnitz.youcan/">YouCan</a>. To schedule and keep focos on your goals</p>
+
+<h2>Final thoughts</h2>
+<p>A routine you can keep is less about intensity and more about consistency. Plan around your real schedule, test yourself instead of just rereading, revisit material over time, and take breaks that reset your attention. Start with one habit from this list this week. Add another once it feels natural.</p>
+</article>
+</main>
+</body>
+</html>
