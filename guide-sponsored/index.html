@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Guides | Dr.Nitz</title>
+<meta name="description" content="Short, practical guides from Dr.Nitz for students and Aspirant's. Start with how to incorporate a study habit you can follow.">
+<style>
+  :root {
+    --desk: #e8edf2;
+    --card: #ffffff;
+    --ink: #1b2a41;
+    --muted: #586374;
+    --accent: #24468a;
+    --ruling: #d3deea;
+    --margin: #e08a8a;
+    --edge: #c3cfdc;
+    --line: 22px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --desk: #13171c;
+      --card: #1c222a;
+      --ink: #e6ebf2;
+      --muted: #9aa6b5;
+      --accent: #93b4ff;
+      --ruling: #2a3440;
+      --margin: #8a4a4a;
+      --edge: #2c3641;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--desk);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 14px;
+    line-height: var(--line);
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 1.75rem 1rem 2rem; }
+
+  header { margin-bottom: 1.5rem; }
+  h1, h2 { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+  h1 { font-size: 1.6rem; line-height: 1.2; margin: 0 0 0.25rem; }
+  .lede { margin: 0; color: var(--muted); }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem 1.25rem;
+    list-style: none;
+    margin: 0;
+    padding: 0 6px 6px 0;
+  }
+
+  .card {
+    position: relative;
+    display: block;
+    height: 100%;
+    background: var(--card);
+    border: 1px solid var(--edge);
+    border-radius: 3px;
+    box-shadow: 4px 4px 0 var(--edge);
+    color: inherit;
+    text-decoration: none;
+    overflow: hidden;
+  }
+  .card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 30px;
+    width: 1px;
+    background: var(--margin);
+  }
+  .card:hover { border-color: var(--accent); box-shadow: 4px 4px 0 var(--accent); }
+  .card:hover h2 { color: var(--accent); }
+  .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+  .head { padding: 10px 14px 8px 44px; border-bottom: 2px solid var(--margin); }
+  h2 { font-size: 1.2rem; line-height: 1.3; margin: 0; }
+
+  .body {
+    padding: 0 14px 0 44px;
+    background-image: repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent calc(var(--line) - 1px),
+      var(--ruling) calc(var(--line) - 1px),
+      var(--ruling) var(--line)
+    );
+  }
+  .body p { margin: 0; }
+  .meta { display: flex; flex-wrap: wrap; gap: 0 14px; color: var(--muted); font-size: 13px; }
+  .meta em { font-style: italic; }
+
+  footer { margin-top: 1.25rem; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Guides</h1>
+    <p class="lede">Short, practical guides for Aspirant's, by Dr.Nitz.</p>
+  </header>
+
+  <main>
+    <ul class="grid">
+      <li>
+        <a class="card" href="https://drnitz.com/guide-sponsored/study-routine.html">
+          <div class="head">
+            <h2>Developing a Study Routine </h2>
+          </div>
+          <div class="body">
+            <p>How to plan around your everyday routine, test yourself instead of rereading, and review over time.</p>
+            <p class="meta"><span>Study habits</span><span>3 min read</span><em>Sponsored</em></p>
+          </div>
+        </a>
+      </li>
+    </ul>
+  </main>
+
+  <footer>Cure. Code. Create.</footer>
+</div>
+</body>
+</html>
+
