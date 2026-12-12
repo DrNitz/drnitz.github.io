@@ -21,11 +21,6 @@
             --muted: #9FB0BC;
             --accent: #66FCF1;
             --accent-deep: #45A29E;
-            --paper: #f4eee1;
-            --paper-ink: #1b2e34;
-            --paper-soft: #4a5d63;
-            --paper-line: rgba(27, 46, 52, 0.2);
-            --paper-teal: #0b6478;
             --font-body: 'Atkinson Hyperlegible', system-ui, sans-serif;
             --font-display: 'Crimson Pro', Georgia, serif;
             --content: 1120px;
@@ -77,52 +72,10 @@
         .site-nav a:hover { color: var(--text); background: var(--surface); }
         .site-nav a.primary { color: var(--accent); border: 1px solid rgba(102, 252, 241, 0.28); }
 
-        /* Paper topic box */
+        /* Hero waveform */
         .hero { padding-top: 112px; padding-bottom: 56px; }
-        .paper {
-            position: relative;
-            display: grid; grid-template-columns: 1.45fr 0.55fr; gap: 48px; align-items: end;
-            padding: clamp(30px, 5vw, 56px);
-            color: var(--paper-ink);
-            background-color: var(--paper);
-            background-image:
-                radial-gradient(120% 100% at 8% -10%, #fffdf8 0%, rgba(255, 253, 248, 0) 58%),
-                url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23p)' opacity='0.05'/%3E%3C/svg%3E");
-            background-size: auto, 140px 140px;
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            border-radius: 6px;
-            box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5), inset 0 0 120px rgba(120, 92, 48, 0.08);
-            overflow: hidden;
-        }
-        .paper-kicker { color: var(--paper-teal); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; margin: 0; }
-        .paper h2 {
-            font-family: var(--font-display);
-            font-size: clamp(2.5rem, 7vw, 4.6rem);
-            line-height: 1; letter-spacing: -0.02em; font-weight: 700;
-            margin: 14px 0 14px; color: var(--paper-ink);
-        }
-        .paper-sub { color: var(--paper-soft); font-size: 1.02rem; max-width: 46ch; margin: 0; }
-        .paper-actions { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; margin-top: 30px; }
-        .paper-btn {
-            display: inline-flex; align-items: center; min-height: 46px; padding: 10px 20px;
-            background: var(--paper-teal); color: #fff; border: 1px solid var(--paper-teal);
-            border-radius: 6px; font-weight: 700; font-size: 0.92rem;
-            transition: background 0.2s ease, border-color 0.2s ease;
-        }
-        .paper-btn:hover { background: #084e5e; border-color: #084e5e; }
-        .paper a:focus-visible { outline: 3px solid var(--paper-ink); outline-offset: 3px; }
-        .paper-link {
-            color: var(--paper-teal); font-weight: 700; font-size: 0.9rem;
-            text-decoration: underline; text-decoration-color: rgba(11, 100, 120, 0.4); text-underline-offset: 4px;
-        }
-        .paper-link:hover { text-decoration-color: currentColor; }
-
-        .paper-facts {
-            margin: 0; padding-left: 36px; border-left: 1px solid var(--paper-line);
-            display: flex; flex-direction: column; gap: 16px;
-        }
-        .paper-fact dt { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--paper-soft); }
-        .paper-fact dd { margin: 2px 0 0; font-family: var(--font-display); font-size: 1.5rem; line-height: 1.1; color: var(--paper-teal); font-weight: 700; }
+        .hero-art { display: block; width: min(100%, 1040px); margin-inline: auto; }
+        .hero-art img { display: block; width: 100%; height: auto; }
 
         /* Sections */
         .section { padding: 58px 0; border-top: 1px solid var(--border); }
@@ -181,13 +134,7 @@
         .copyright { width: 100%; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 0.78rem; color: var(--muted); }
         .copyright a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 
-        @media (prefers-reduced-motion: no-preference) {
-            .paper-btn:hover { transform: translateY(-1px); }
-        }
-
         @media (max-width: 900px) {
-            .paper { grid-template-columns: 1fr; gap: 28px; align-items: start; }
-            .paper-facts { padding-left: 0; border-left: 0; border-top: 1px solid var(--paper-line); padding-top: 20px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
             .about-grid { grid-template-columns: 1fr; gap: 24px; }
             .contact { grid-template-columns: 1fr; gap: 20px; }
         }
@@ -199,9 +146,6 @@
             .site-nav a.nav-top { display: none; }
             .site-nav a.primary { display: none; }
             .hero { padding-top: 96px; padding-bottom: 40px; }
-            .paper { padding: 28px 22px; }
-            .paper-facts { gap: 10px; }
-            .paper-fact dd { font-size: 1.25rem; }
             .topic { grid-template-columns: 1fr auto; gap: 10px 14px; }
             .topic p { font-size: 0.88rem; }
             .topic-action { grid-column: 1 / -1; justify-self: start; }
@@ -211,11 +155,6 @@
         }
         @media (max-width: 380px) {
             .site-nav a.nav-contact { display: none; }
-        }
-        @media (max-width: 400px) {
-            .paper-facts { grid-template-columns: 1fr; gap: 10px; }
-            .paper-fact { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
-            .paper-fact dd { margin: 0; font-size: 1.15rem; }
         }
     </style>
 
@@ -291,22 +230,10 @@
         <h1 class="sr-only">Dr.Nitz — Anraksha clinical education</h1>
 
         <section id="top" class="hero wrap">
-            <article class="paper">
-                <div>
-                    <p class="paper-kicker">Live topic</p>
-                    <h2>Hypertension</h2>
-                    <p class="paper-sub">High blood pressure: what it is, why it happens, how it is diagnosed, and how it is treated.</p>
-                    <div class="paper-actions">
-                        <a class="paper-btn" href="anraksha/hypertension/">Read the guide</a>
-                        <a class="paper-link" href="anraksha/hypertension/hypertension-mastery.pptx">Slides (.pptx)</a>
-                    </div>
-                </div>
-                <dl class="paper-facts">
-                    <div class="paper-fact"><dt>Slides</dt><dd>30</dd></div>
-                    <div class="paper-fact"><dt>Worked cases</dt><dd>4</dd></div>
-                    <div class="paper-fact"><dt>Last reviewed</dt><dd>8 Dec 2026</dd></div>
-                </dl>
-            </article>
+            <picture class="hero-art">
+                <source srcset="image/heartbeat.svg" media="(prefers-reduced-motion: no-preference)">
+                <img src="image/heartbeat-static.svg" alt="Heartbeat waveform" width="320" height="100">
+            </picture>
         </section>
 
         <section id="topics" class="section">
