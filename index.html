@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr.Nitz | Anraksha. Clinical Education</title>
+    <title>Dr.Nitz | Anraksha — Clinical Education</title>
 
     <link rel="icon" href="image/icon.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,7 +16,7 @@
         :root {
             --bg: #0b0c10;
             --surface: rgba(255, 255, 255, 0.035);
-            --border: rgba(255, 255, 255, 0.35);
+            --border: rgba(255, 255, 255, 0.12);
             --text: #EAF0F3;
             --muted: #9FB0BC;
             --accent: #66FCF1;
@@ -32,6 +32,7 @@
             font-family: var(--font-body);
             line-height: 1.65;
             -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
         }
 
         #anatomy-figure {
@@ -40,57 +41,62 @@
         }
 
         .wrap { width: min(var(--content), 100% - 48px); margin-inline: auto; }
-        [id] { scroll-margin-top: 80px; }
+        [id] { scroll-margin-top: 48px; }
         a { color: inherit; text-decoration: none; }
         a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
 
         .skip-link { position: absolute; top: -60px; left: 16px; z-index: 50; background: var(--text); color: var(--bg); padding: 10px 16px; border-radius: 6px; }
         .skip-link:focus { top: 12px; }
+        main:focus { outline: none; }
+
+        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 
         .icon { width: 20px; height: 20px; flex: none; stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 
+        /* Header */
         .site-header {
             position: fixed; top: 0; left: 0; right: 0; z-index: 20;
-            background: #0b0c10;
+            background: rgba(11, 12, 16, 0.82);
+            backdrop-filter: blur(14px);
             border-bottom: 1px solid var(--border);
         }
         .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 72px; }
-        .brand { display: flex; align-items: center; gap: 12px; flex: none; min-height: 44px; }
+        .brand { display: flex; align-items: center; gap: 12px; flex: none; }
         .brand-mark {
             width: 36px; height: 36px; border: 1px solid var(--border); border-radius: 9px;
             display: grid; place-items: center; color: var(--accent); background: var(--surface);
         }
         .brand strong { display: block; white-space: nowrap; font-family: var(--font-display); font-size: 1.5rem; line-height: 1; letter-spacing: -0.01em; }
         .site-nav { display: flex; gap: 6px; align-items: center; }
-        .site-nav a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; padding: 11px 14px; border-radius: 7px; font-size: 0.88rem; font-weight: 500; color: var(--muted); transition: color 0.2s ease, background 0.2s ease; }
+        .site-nav a { padding: 9px 14px; border-radius: 7px; font-size: 0.88rem; font-weight: 500; color: var(--muted); transition: color 0.2s ease, background 0.2s ease; }
         .site-nav a:hover { color: var(--text); background: var(--surface); }
-        .site-nav a.primary { color: var(--accent); border: 1px solid rgba(102, 252, 241, 0.55); }
+        .site-nav a.primary { color: var(--accent); border: 1px solid rgba(102, 252, 241, 0.28); }
 
+        /* Hero waveform */
         .hero { padding-top: 112px; padding-bottom: 56px; }
-        .hero h1 { font-family: var(--font-display); font-size: clamp(2rem, 4.4vw, 3rem); line-height: 1.08; letter-spacing: -0.02em; margin: 0 0 12px; font-weight: 700; max-width: 18ch; }
-        .hero-intro { color: var(--muted); max-width: 60ch; margin: 0 0 28px; font-size: 1rem; }
         .hero-art { display: block; width: min(100%, 1040px); margin-inline: auto; }
         .hero-art img { display: block; width: 100%; height: auto; }
 
+        /* Sections */
         .section { padding: 58px 0; border-top: 1px solid var(--border); }
-        .section-label { color: var(--accent-deep); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.02em; }
+        .section-label { color: var(--accent-deep); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
         h2 { font-family: var(--font-display); font-size: clamp(1.9rem, 3.6vw, 2.7rem); line-height: 1.1; letter-spacing: -0.015em; margin: 8px 0 10px; font-weight: 700; }
         .lead { color: var(--muted); max-width: 66ch; font-size: 0.98rem; }
         .section-head { max-width: 66ch; }
-        .subsection-head { max-width: 66ch; margin-top: 34px; }
-        .subsection-head h3 { font-family: var(--font-display); font-size: 1.35rem; line-height: 1.2; margin: 0 0 6px; font-weight: 700; }
 
+        /* Topic index */
         .topics { list-style: none; padding: 0; margin: 24px 0 0; border-top: 1px solid var(--border); }
         .topic { display: grid; grid-template-columns: minmax(0, 1fr) 110px 110px; gap: 20px; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--border); }
         .topic h3 { font-family: var(--font-display); font-size: 1.18rem; line-height: 1.25; margin: 0 0 2px; font-weight: 700; }
         .topic p { color: var(--muted); font-size: 0.9rem; margin: 0; }
-        .state { display: inline-block; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.02em; white-space: nowrap; }
-        .state-live { color: var(--accent); }
-        .state-draft { color: #8FD9D5; border-bottom: 1px solid rgba(69, 162, 158, 0.65); }
-        .state-planned { color: var(--muted); }
-        .topic-action { justify-self: end; display: inline-flex; align-items: center; min-height: 44px; font-size: 0.82rem; font-weight: 700; color: var(--accent); text-decoration: underline; text-decoration-color: rgba(102, 252, 241, 0.4); text-underline-offset: 4px; }
+        .state { display: inline-block; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 100px; white-space: nowrap; border: 1px solid transparent; }
+        .state-live { color: #06171a; background: var(--accent); }
+        .state-draft { color: var(--accent-deep); border-color: rgba(69, 162, 158, 0.55); }
+        .state-planned { color: var(--muted); border-color: var(--border); }
+        .topic-action { justify-self: end; font-size: 0.82rem; font-weight: 700; color: var(--accent); text-decoration: underline; text-decoration-color: rgba(102, 252, 241, 0.4); text-underline-offset: 4px; }
         .topic-action:hover { text-decoration-color: var(--accent); }
 
+        /* About */
         .about-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: start; }
         .byline { display: flex; align-items: center; gap: 14px; margin: 0 0 18px; }
         .byline img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; object-position: center; border: 1px solid var(--border); }
@@ -103,41 +109,52 @@
         .notice h3 { font-size: 0.95rem; margin: 0 0 8px; color: var(--accent); font-weight: 700; }
         .notice p { color: var(--muted); font-size: 0.87rem; margin: 0; }
 
+        /* Elsewhere */
+        .elsewhere { padding: 40px 0; border-top: 1px solid var(--border); }
+        .link-list { margin-top: 14px; border-top: 1px solid var(--border); }
+        .link-row { display: grid; grid-template-columns: 200px 1fr; gap: 20px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--border); }
+        .link-row strong { font-size: 0.94rem; font-weight: 700; transition: color 0.2s ease; text-decoration: underline; text-decoration-color: rgba(234, 240, 243, 0.32); text-underline-offset: 4px; }
+        .link-row span { color: var(--muted); font-size: 0.86rem; }
+        .link-row:hover strong { color: var(--accent); }
+
+        /* Contact */
         .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: end; }
         .contact-links { display: flex; flex-wrap: wrap; gap: 10px; }
-        .contact-links a { display: inline-flex; align-items: center; min-height: 44px; gap: 9px; padding: 12px 16px; border: 1px solid var(--border); border-radius: 8px; color: var(--text); font-size: 0.9rem; background: var(--surface); transition: border-color 0.2s ease, color 0.2s ease; }
+        .contact-links a { display: inline-flex; align-items: center; gap: 9px; padding: 12px 16px; border: 1px solid var(--border); border-radius: 8px; color: var(--text); font-size: 0.9rem; background: var(--surface); transition: border-color 0.2s ease, color 0.2s ease; }
         .contact-links a:hover { border-color: var(--accent-deep); color: var(--accent); }
         .contact-links .icon { width: 17px; height: 17px; }
 
         .site-footer { border-top: 1px solid var(--border); padding: 28px 0 32px; }
         .footer-inner { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; align-items: flex-start; }
         .footer-links { display: flex; flex-wrap: wrap; gap: 16px; }
-        .footer-links a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 0 4px; font-size: 0.86rem; color: var(--muted); }
+        .footer-links a { font-size: 0.86rem; color: var(--muted); }
         .footer-links a:hover { color: var(--accent); }
         .motto { font-family: var(--font-display); letter-spacing: 0.12em; font-size: 0.88rem; color: var(--accent); }
-        .motto-translation { font-family: var(--font-display); font-size: 0.84rem; color: var(--muted); margin-top: 4px; }
         .footer-note { font-size: 0.84rem; color: var(--muted); margin-top: 6px; }
         .copyright { width: 100%; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 0.78rem; color: var(--muted); }
-        .copyright a { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+        .copyright a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 
         @media (max-width: 900px) {
             .about-grid { grid-template-columns: 1fr; gap: 24px; }
             .contact { grid-template-columns: 1fr; gap: 20px; }
         }
-        @media (max-width: 768px) {
-            .topic { grid-template-columns: minmax(0, 1fr) auto; gap: 10px 14px; }
-            .topic-action { grid-column: 1 / -1; justify-self: start; }
-            .section { padding: 48px 0; }
-        }
         @media (max-width: 640px) {
             .wrap { width: min(var(--content), 100% - 32px); }
-            .header-inner { flex-wrap: wrap; gap: 8px 12px; min-height: 0; padding: 8px 0; }
-            .site-nav { gap: 2px; flex-wrap: wrap; }
-            .site-nav a { padding: 12px 10px; font-size: 0.82rem; }
+            .header-inner { gap: 12px; min-height: 64px; }
+            .site-nav { gap: 2px; }
+            .site-nav a { padding: 7px 8px; font-size: 0.8rem; }
+            .site-nav a.nav-top { display: none; }
+            .site-nav a.primary { display: none; }
             .hero { padding-top: 96px; padding-bottom: 40px; }
+            .topic { grid-template-columns: 1fr auto; gap: 10px 14px; }
             .topic p { font-size: 0.88rem; }
+            .topic-action { grid-column: 1 / -1; justify-self: start; }
             #anatomy-figure { opacity: 0.1; }
+            .link-row { grid-template-columns: 1fr; gap: 2px; }
             .section { padding: 40px 0; }
+        }
+        @media (max-width: 380px) {
+            .site-nav a.nav-contact { display: none; }
         }
     </style>
 
@@ -187,20 +204,21 @@
         <symbol id="i-cross" viewBox="0 0 24 24"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></symbol>
         <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
         <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
     </svg>
 
     <a class="skip-link" href="#main">Skip to content</a>
-    <img src="anatomy_bg.png?v=3" alt="" aria-hidden="true" id="anatomy-figure" width="1024" height="1024" fetchpriority="low" decoding="async">
+    <img src="anatomy_bg.png?v=3" alt="" aria-hidden="true" id="anatomy-figure" fetchpriority="low" decoding="async">
 
     <header class="site-header">
         <div class="wrap header-inner">
-            <a class="brand" href="#top" aria-label="Dr.Nitz home">
+            <a class="brand" href="#top" aria-label="Dr.Nitz — home">
                 <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg></span>
                 <span><strong>Dr.Nitz</strong></span>
             </a>
             <nav class="site-nav" aria-label="Primary">
                 <a href="#top" class="nav-top">Top</a>
-                <a href="#topics">Work</a>
+                <a href="#topics">Topics</a>
                 <a href="#about">About</a>
                 <a href="#contact" class="nav-contact">Contact</a>
                 <a class="primary" href="anraksha/">Anraksha</a>
@@ -209,61 +227,23 @@
     </header>
 
     <main id="main" tabindex="-1">
+        <h1 class="sr-only">Dr.Nitz — Anraksha clinical education</h1>
+
         <section id="top" class="hero wrap">
-            <h1>Dr.Nitz. Clinical education, in plain words.</h1>
-            <p class="hero-intro">I am a practising GP. Here I write about diseases in simple words, and build small tools that help.</p>
             <picture class="hero-art">
                 <source srcset="image/heartbeat.svg" media="(prefers-reduced-motion: no-preference)">
-                <img src="image/heartbeat-static.svg" alt="Heartbeat waveform" width="320" height="100" fetchpriority="high">
+                <img src="image/heartbeat-static.svg" alt="Heartbeat waveform" width="320" height="100">
             </picture>
         </section>
 
         <section id="topics" class="section">
             <div class="wrap">
                 <div class="section-head">
-                    <div class="section-label">Work</div>
-                    <h2>What I am building.</h2>
-                    <p class="lead">Four projects at different stages. I write the clinical side and build the rest with good collaborators.</p>
+                    <div class="section-label">01 / Topics</div>
+                    <h2>What Anraksha covers.</h2>
+                    <p class="lead">Each topic explains one disease or body system in simple words: how it happens, what causes it, how it is diagnosed, and how it is treated.</p>
                 </div>
                 <ul class="topics">
-                    <li class="topic">
-                        <div>
-                            <h3>Anraksha</h3>
-                            <p>Clinical education. Diseases explained in simple words, with detail for doctors.</p>
-                        </div>
-                        <span class="state state-live">Live</span>
-                        <a class="topic-action" href="anraksha/">Read guides</a>
-                    </li>
-                    <li class="topic">
-                        <div>
-                            <h3>Nnotes</h3>
-                            <p>Android handwriting app. Recognition runs on the device; notes stay on the phone. Lead Dev: Harshita.</p>
-                        </div>
-                        <span class="state state-live">Live</span>
-                        <a class="topic-action" href="nnotes/">See the app</a>
-                    </li>
-                    <li class="topic">
-                        <div>
-                            <h3>P2P Companion</h3>
-                            <p>Live P2P crypto rates and spreads across 6 exchanges and 80+ fiat currencies.</p>
-                        </div>
-                        <span class="state state-live">Live</span>
-                        <a class="topic-action" href="https://p2pcompanion.com" target="_blank" rel="noopener noreferrer">Open site</a>
-                    </li>
-                    <li class="topic">
-                        <div>
-                            <h3>Med Reminder</h3>
-                            <p>Medication tracking and dosage reminders. A prototype, with the code on GitHub.</p>
-                        </div>
-                        <span class="state state-draft">Prototype</span>
-                        <a class="topic-action" href="https://github.com/drnitz/Med" target="_blank" rel="noopener noreferrer">View code</a>
-                    </li>
-                </ul>
-                <div class="subsection-head">
-                    <h3>Anraksha topics</h3>
-                    <p class="lead">One topic at a time, written and reviewed. Hypertension is ready. The rest are queued.</p>
-                </div>
-                <ul class="topics topics-secondary">
                     <li class="topic">
                         <div>
                             <h3>Hypertension</h3>
@@ -321,9 +301,9 @@
         <section id="about" class="section">
             <div class="wrap about-grid">
                 <div>
-                    <div class="section-label">About</div>
+                    <div class="section-label">02 / About</div>
                     <div class="byline">
-                        <img src="drn_avatar.jpg" alt="Portrait of Dr.Nitz" width="112" height="112" loading="lazy" data-fallback="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23111820'/%3E%3Ctext x='50' y='56' font-family='sans-serif' font-size='30' fill='%2366FCF1' text-anchor='middle'%3EDr.N%3C/text%3E%3C/svg%3E">
+                        <img src="drn_avatar.jpg" alt="Portrait of Dr.Nitz" width="1600" height="1600" loading="lazy" data-fallback="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23111820'/%3E%3Ctext x='50' y='56' font-family='sans-serif' font-size='30' fill='%2366FCF1' text-anchor='middle'%3EDr.N%3C/text%3E%3C/svg%3E">
                         <div><strong>Dr.Nitz</strong><span>General practitioner, MBBS</span></div>
                     </div>
                     <h2>Written by a GP.</h2>
@@ -338,17 +318,33 @@
             </div>
         </section>
 
+        <section class="elsewhere" aria-label="Other tools">
+            <div class="wrap">
+                <div class="section-label">Elsewhere</div>
+                <div class="link-list">
+                    <a class="link-row" href="nnotes/">
+                        <strong>Nnotes</strong>
+                        <span>Android handwriting app. Recognition runs on the device; notes stay on the phone. Lead Dev: Harshita.</span>
+                    </a>
+                    <a class="link-row" href="https://p2pcompanion.com" target="_blank" rel="noopener noreferrer">
+                        <strong>P2P Companion</strong>
+                        <span>Live P2P crypto rates and spreads across 6 exchanges and 80+ fiat currencies.</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
         <section id="contact" class="section">
             <div class="wrap contact">
                 <div>
-                    <div class="section-label">Contact</div>
+                    <div class="section-label">03 / Contact</div>
                     <h2>Send a correction.</h2>
                     <p class="lead">If something is unclear, out of date, or wrong, email is the fastest route. Include the topic and the sentence.</p>
                 </div>
                 <div class="contact-links">
                     <a href="mailto:drnitz@proton.me"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> drnitz@proton.me</a>
                     <a href="https://x.com/14itish" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg> X / Twitter</a>
-                    <a href="https://t.me/Niti0014" target="_blank" rel="noopener noreferrer">Telegram</a>
+                    <a href="https://t.me/Niti0014" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg> Telegram</a>
                 </div>
             </div>
         </section>
@@ -358,12 +354,11 @@
         <div class="wrap footer-inner">
             <div>
                 <div class="motto">PRIMUM NON NOCERE.</div>
-                <p class="motto-translation">First, do no harm.</p>
                 <p class="footer-note">Clinical education by Dr.Nitz.</p>
             </div>
             <nav class="footer-links" aria-label="Footer">
                 <a href="anraksha/">Anraksha</a>
-                <a href="#topics">Work</a>
+                <a href="#topics">Topics</a>
                 <a href="nnotes/">Nnotes</a>
                 <a href="privacy/">Privacy</a>
                 <a href="https://github.com/drnitz" target="_blank" rel="noopener noreferrer">GitHub</a>
