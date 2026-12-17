@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr.Nitz | Anraksha — Clinical Education</title>
+    <title>Dr.Nitz — Take care of yourself</title>
 
     <link rel="icon" href="image/icon.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,18 +12,58 @@
     <link rel="stylesheet" href="assets/base.css">
     <link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
 
+    <meta name="theme-color" id="theme-color" content="#0b0c10">
+    <script>
+        (function () {
+            var root = document.documentElement;
+            root.classList.add('js');
+            var stored = null;
+            try { stored = localStorage.getItem('theme'); } catch (e) {}
+            var theme = stored === 'light' || stored === 'dark'
+                ? stored
+                : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+            root.dataset.theme = theme;
+            var meta = document.getElementById('theme-color');
+            if (meta) meta.content = theme === 'light' ? '#f3f5f4' : '#0b0c10';
+        })();
+    </script>
+
     <style>
         :root {
+            color-scheme: dark;
             --bg: #0b0c10;
+            --bg-header: rgba(11, 12, 16, 0.82);
             --surface: rgba(255, 255, 255, 0.035);
+            --surface-hover: rgba(255, 255, 255, 0.06);
             --border: rgba(255, 255, 255, 0.12);
             --text: #EAF0F3;
             --muted: #9FB0BC;
             --accent: #66FCF1;
             --accent-deep: #45A29E;
+            --accent-line: rgba(102, 252, 241, 0.35);
+            --underline: rgba(234, 240, 243, 0.28);
+            --skeleton-opacity: 0.12;
+            --skeleton-filter: none;
             --font-body: 'Atkinson Hyperlegible', system-ui, sans-serif;
             --font-display: 'Crimson Pro', Georgia, serif;
             --content: 1120px;
+        }
+
+        :root[data-theme="light"] {
+            color-scheme: light;
+            --bg: #f3f5f4;
+            --bg-header: rgba(243, 245, 244, 0.88);
+            --surface: rgba(11, 12, 16, 0.035);
+            --surface-hover: rgba(11, 12, 16, 0.06);
+            --border: rgba(11, 12, 16, 0.14);
+            --text: #0f1419;
+            --muted: #4f5d66;
+            --accent: #0e7880;
+            --accent-deep: #0a5f66;
+            --accent-line: rgba(14, 120, 128, 0.4);
+            --underline: rgba(15, 20, 25, 0.26);
+            --skeleton-opacity: 0.18;
+            --skeleton-filter: brightness(0.42) saturate(0.85);
         }
 
         body {
@@ -34,142 +74,210 @@
             -webkit-font-smoothing: antialiased;
             overflow-x: hidden;
         }
+        @media (prefers-reduced-motion: no-preference) {
+            body { transition: background-color 0.25s ease, color 0.25s ease; }
+        }
 
         #anatomy-figure {
             position: fixed; top: calc(50% + 24px); left: 50%; transform: translate(-50%, -50%);
-            height: 86vh; z-index: -1; opacity: 0.14; pointer-events: none;
+            height: 86vh; width: auto; z-index: -1; pointer-events: none;
+            opacity: var(--skeleton-opacity);
+            filter: var(--skeleton-filter);
+        }
+        @media (prefers-reduced-motion: no-preference) {
+            #anatomy-figure { transition: opacity 0.3s ease, filter 0.3s ease; }
         }
 
         .wrap { width: min(var(--content), 100% - 48px); margin-inline: auto; }
-        [id] { scroll-margin-top: 48px; }
+        [id] { scroll-margin-top: 96px; }
         a { color: inherit; text-decoration: none; }
-        a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
+        a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
 
         .skip-link { position: absolute; top: -60px; left: 16px; z-index: 50; background: var(--text); color: var(--bg); padding: 10px 16px; border-radius: 6px; }
         .skip-link:focus { top: 12px; }
         main:focus { outline: none; }
-
-        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 
         .icon { width: 20px; height: 20px; flex: none; stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 
         /* Header */
         .site-header {
             position: fixed; top: 0; left: 0; right: 0; z-index: 20;
-            background: rgba(11, 12, 16, 0.82);
+            background: var(--bg-header);
             backdrop-filter: blur(14px);
             border-bottom: 1px solid var(--border);
         }
-        .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 72px; }
-        .brand { display: flex; align-items: center; gap: 12px; flex: none; }
+        @media (prefers-reduced-motion: no-preference) {
+            .site-header { transition: background-color 0.25s ease, border-color 0.25s ease; }
+        }
+        .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 68px; }
+        .brand { display: flex; align-items: center; gap: 12px; flex: none; border-radius: 8px; }
         .brand-mark {
-            width: 36px; height: 36px; border: 1px solid var(--border); border-radius: 9px;
+            width: 34px; height: 34px; border: 1px solid var(--border); border-radius: 9px;
             display: grid; place-items: center; color: var(--accent); background: var(--surface);
         }
-        .brand strong { display: block; white-space: nowrap; font-family: var(--font-display); font-size: 1.5rem; line-height: 1; letter-spacing: -0.01em; }
-        .site-nav { display: flex; gap: 6px; align-items: center; }
-        .site-nav a { padding: 9px 14px; border-radius: 7px; font-size: 0.88rem; font-weight: 500; color: var(--muted); transition: color 0.2s ease, background 0.2s ease; }
+        .brand-mark .icon { width: 17px; height: 17px; }
+        .brand strong { display: block; white-space: nowrap; font-family: var(--font-display); font-size: 1.45rem; line-height: 1; letter-spacing: 0.01em; }
+        .header-actions { display: flex; align-items: center; gap: 4px; }
+        .site-nav { display: flex; gap: 4px; align-items: center; }
+        .site-nav a { padding: 9px 12px; border-radius: 7px; font-size: 0.86rem; font-weight: 500; color: var(--muted); transition: color 0.2s ease, background-color 0.2s ease; }
         .site-nav a:hover { color: var(--text); background: var(--surface); }
-        .site-nav a.primary { color: var(--accent); border: 1px solid rgba(102, 252, 241, 0.28); }
+        .site-nav a.is-active { color: var(--text); background: var(--surface); box-shadow: inset 0 -2px 0 var(--accent); }
 
-        /* Hero waveform */
-        .hero { padding-top: 112px; padding-bottom: 56px; }
-        .hero-art { display: block; width: min(100%, 1040px); margin-inline: auto; }
-        .hero-art img { display: block; width: 100%; height: auto; }
+        .theme-toggle {
+            display: inline-grid; place-items: center; flex: none;
+            width: 38px; height: 38px; margin-left: 4px;
+            border: 1px solid var(--border); border-radius: 8px;
+            background: var(--surface); color: var(--muted);
+            transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+        }
+        .theme-toggle:hover { color: var(--text); border-color: var(--accent-deep); background: var(--surface-hover); }
+        .theme-toggle .icon { width: 17px; height: 17px; }
+        .theme-toggle .icon-sun { display: none; }
+        :root[data-theme="light"] .theme-toggle .icon-sun { display: block; }
+        :root[data-theme="light"] .theme-toggle .icon-moon { display: none; }
+
+        /* Hero */
+        .hero { padding-top: 116px; padding-bottom: 44px; }
+        .hero-card {
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            background: var(--surface);
+            padding: clamp(26px, 4.2vw, 52px);
+        }
+        @media (prefers-reduced-motion: no-preference) {
+            .hero-card { transition: background-color 0.25s ease, border-color 0.25s ease; }
+        }
+        .eyebrow { color: var(--accent-deep); font-size: 0.76rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; }
+        h1 {
+            font-family: var(--font-display);
+            font-size: clamp(2.5rem, 6.4vw, 4.4rem);
+            line-height: 1.02;
+            letter-spacing: -0.02em;
+            font-weight: 600;
+            margin: 14px 0 18px;
+        }
+        .hero-lead { color: var(--muted); max-width: 64ch; font-size: 1rem; }
+        .hero-lead strong { color: var(--text); font-weight: 700; }
+        .motto-line { margin-top: 28px; color: var(--muted); font-size: 0.92rem; }
+        .motto-line .latin { font-family: var(--font-display); font-style: italic; font-size: 1.22rem; color: var(--text); letter-spacing: 0.02em; }
 
         /* Sections */
-        .section { padding: 58px 0; border-top: 1px solid var(--border); }
-        .section-label { color: var(--accent-deep); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
-        h2 { font-family: var(--font-display); font-size: clamp(1.9rem, 3.6vw, 2.7rem); line-height: 1.1; letter-spacing: -0.015em; margin: 8px 0 10px; font-weight: 700; }
-        .lead { color: var(--muted); max-width: 66ch; font-size: 0.98rem; }
-        .section-head { max-width: 66ch; }
+        .section { padding: 52px 0; border-top: 1px solid var(--border); }
+        .section-label { color: var(--accent-deep); font-size: 0.76rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+        h2 { font-family: var(--font-display); font-size: clamp(1.85rem, 3.4vw, 2.6rem); line-height: 1.1; letter-spacing: -0.015em; margin: 8px 0 12px; font-weight: 700; }
+        .lead { color: var(--muted); max-width: 68ch; font-size: 0.98rem; }
+        .section-head { max-width: 68ch; }
+        h2 .quiet-link { text-decoration: underline; text-decoration-color: var(--accent-line); text-decoration-thickness: 2px; text-underline-offset: 6px; transition: color 0.2s ease, text-decoration-color 0.2s ease; }
+        h2 .quiet-link:hover { color: var(--accent); text-decoration-color: var(--accent); }
 
-        /* Topic index */
-        .topics { list-style: none; padding: 0; margin: 24px 0 0; border-top: 1px solid var(--border); }
-        .topic { display: grid; grid-template-columns: minmax(0, 1fr) 110px 110px; gap: 20px; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--border); }
-        .topic h3 { font-family: var(--font-display); font-size: 1.18rem; line-height: 1.25; margin: 0 0 2px; font-weight: 700; }
-        .topic p { color: var(--muted); font-size: 0.94rem; margin: 0; }
-        .state { display: inline-block; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 100px; white-space: nowrap; border: 1px solid transparent; }
-        .state-live { color: #06171a; background: var(--accent); }
-        .state-draft { color: var(--accent-deep); border-color: rgba(69, 162, 158, 0.55); }
-        .state-planned { color: var(--muted); border-color: var(--border); }
-        .topic-action { justify-self: end; font-size: 0.82rem; font-weight: 700; color: var(--accent); text-decoration: underline; text-decoration-color: rgba(102, 252, 241, 0.4); text-underline-offset: 4px; }
-        .topic-action:hover { text-decoration-color: var(--accent); }
+        /* Anraksha covers */
+        .covers { list-style: none; padding: 0; margin: 26px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; }
+        .covers li { display: flex; gap: 10px; align-items: baseline; padding: 12px 0; border-bottom: 1px solid var(--border); font-size: 0.94rem; }
+        .covers li::before { content: "→"; color: var(--accent); font-size: 0.9rem; flex: none; }
+        .note {
+            margin-top: 24px; max-width: 72ch; color: var(--muted); font-size: 0.82rem; line-height: 1.6;
+            border-left: 2px solid var(--accent-line); padding-left: 14px;
+        }
+        .note strong { color: var(--text); font-weight: 700; }
+        .cta {
+            display: inline-flex; align-items: center; gap: 9px; margin-top: 24px;
+            padding: 11px 18px; border-radius: 8px; border: 1px solid var(--accent-line);
+            color: var(--accent); font-size: 0.88rem; font-weight: 700; background: var(--surface);
+            transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+        }
+        .cta:hover { border-color: var(--accent); background: var(--surface-hover); }
+        .cta:active { transform: translateY(1px); }
+
+        /* Tools */
+        .link-list { margin-top: 22px; border-top: 1px solid var(--border); }
+        .link-row {
+            display: grid; grid-template-columns: 180px 1fr; gap: 24px; align-items: baseline;
+            padding: 16px 10px; margin-inline: -10px; border-bottom: 1px solid var(--border); border-radius: 8px;
+        }
+        .link-row strong { font-family: var(--font-display); font-size: 1.12rem; font-weight: 700; }
+        .link-row span { color: var(--muted); font-size: 0.9rem; }
+        a.link-row { transition: background-color 0.2s ease; }
+        a.link-row strong { text-decoration: underline; text-decoration-color: var(--underline); text-underline-offset: 4px; transition: color 0.2s ease, text-decoration-color 0.2s ease; }
+        a.link-row:hover { background: var(--surface); }
+        a.link-row:hover strong { color: var(--accent); text-decoration-color: var(--accent-line); }
+        a.link-row:hover span { color: var(--text); }
 
         /* About */
-        .about-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: start; }
-        .byline { display: flex; align-items: center; gap: 14px; margin: 0 0 18px; }
-        .byline img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; object-position: center; border: 1px solid var(--border); }
-        .byline strong { display: block; font-family: var(--font-display); font-size: 1.15rem; line-height: 1.2; }
-        .byline span { display: block; color: var(--muted); font-size: 0.8rem; }
-        .about-grid .lead { margin-bottom: 18px; }
-        .quote { font-family: var(--font-display); font-size: 1.2rem; line-height: 1.5; color: var(--text); margin: 0; }
-        .about-meta { margin-top: 16px; font-size: 0.84rem; color: var(--muted); }
+        .about-grid { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 40px; align-items: start; }
+        .byline { display: flex; align-items: center; gap: 16px; margin: 20px 0 22px; }
+        .byline img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: center; border: 1px solid var(--border); }
+        .byline strong { display: block; font-family: var(--font-display); font-size: 1.2rem; line-height: 1.2; }
+        .byline span { display: block; color: var(--muted); font-size: 0.82rem; }
+        .about-text { font-size: 1.08rem; color: var(--text); max-width: 56ch; }
         .notice { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 22px; }
+        @media (prefers-reduced-motion: no-preference) {
+            .notice { transition: background-color 0.25s ease, border-color 0.25s ease; }
+        }
         .notice h3 { font-size: 0.95rem; margin: 0 0 8px; color: var(--text); font-weight: 700; }
         .notice p { color: var(--muted); font-size: 0.87rem; margin: 0; }
 
-        /* Elsewhere */
-        .elsewhere { padding: 40px 0; border-top: 1px solid var(--border); }
-        .link-list { margin-top: 14px; border-top: 1px solid var(--border); }
-        .link-row { display: grid; grid-template-columns: 200px 1fr; gap: 20px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--border); }
-        .link-row strong { font-size: 0.94rem; font-weight: 700; transition: color 0.2s ease; text-decoration: underline; text-decoration-color: rgba(234, 240, 243, 0.32); text-underline-offset: 4px; }
-        .link-row span { color: var(--muted); font-size: 0.86rem; }
-        .link-row:hover strong { color: var(--accent); }
+        /* Reveal on scroll */
+        .js .reveal { opacity: 0; transform: translateY(10px); }
+        .js .reveal.is-visible { opacity: 1; transform: none; transition: opacity 0.5s ease, transform 0.5s ease; }
 
-        /* Contact */
-        .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: end; }
-        .contact-links { display: flex; flex-wrap: wrap; gap: 10px; }
-        .contact-links a { display: inline-flex; align-items: center; gap: 9px; padding: 12px 16px; border: 1px solid var(--border); border-radius: 8px; color: var(--text); font-size: 0.9rem; background: var(--surface); transition: border-color 0.2s ease, color 0.2s ease; }
-        .contact-links a:hover { border-color: var(--accent-deep); color: var(--accent); }
-        .contact-links .icon { width: 17px; height: 17px; }
+        /* Footer */
+        .site-footer { border-top: 1px solid var(--border); padding: 36px 0 32px; }
+        .footer-grid { display: grid; grid-template-columns: 1.2fr 0.8fr 1fr; gap: 32px; align-items: start; }
+        .footer-note { color: var(--muted); font-size: 0.84rem; }
+        .footer-note a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+        .footer-col .section-label { display: block; margin-bottom: 10px; }
+        .contact-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+        .contact-list a { font-size: 0.9rem; color: var(--text); text-decoration: underline; text-decoration-color: var(--underline); text-underline-offset: 4px; transition: color 0.2s ease, text-decoration-color 0.2s ease; }
+        .contact-list a:hover { color: var(--accent); text-decoration-color: var(--accent-line); }
+        .footer-col p { color: var(--muted); font-size: 0.82rem; max-width: 34ch; }
+        .motto { font-family: var(--font-display); letter-spacing: 0.1em; font-size: 0.86rem; color: var(--muted); margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--border); }
 
-        .site-footer { border-top: 1px solid var(--border); padding: 28px 0 32px; }
-        .footer-inner { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; align-items: flex-start; }
-        .footer-links { display: flex; flex-wrap: wrap; gap: 16px; }
-        .footer-links a { font-size: 0.86rem; color: var(--muted); }
-        .footer-links a:hover { color: var(--accent); }
-        .motto { font-family: var(--font-display); letter-spacing: 0.12em; font-size: 0.88rem; color: var(--text); }
-        .footer-note { font-size: 0.84rem; color: var(--muted); margin-top: 6px; }
-        .copyright { width: 100%; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 0.82rem; color: var(--muted); }
-        .copyright a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+        @media (prefers-reduced-motion: no-preference) {
+            .section { transition: border-color 0.25s ease; }
+        }
 
         @media (max-width: 900px) {
-            .about-grid { grid-template-columns: 1fr; gap: 24px; }
-            .contact { grid-template-columns: 1fr; gap: 20px; }
+            .about-grid { grid-template-columns: 1fr; gap: 26px; }
+            .footer-grid { grid-template-columns: 1fr 1fr; gap: 26px; }
+            .footer-grid > :first-child { grid-column: 1 / -1; }
         }
         @media (max-width: 640px) {
             .wrap { width: min(var(--content), 100% - 32px); }
-            .header-inner { gap: 12px; min-height: 64px; }
-            .site-nav { gap: 2px; }
+            .header-inner { gap: 10px; min-height: 62px; }
+            .site-nav { gap: 0; }
             .site-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 7px 8px; font-size: 0.8rem; }
-            .site-nav a.nav-top { display: none; }
-            .site-nav a.primary { display: none; }
-            .hero { padding-top: 96px; padding-bottom: 40px; }
-            .topic { grid-template-columns: 1fr auto; gap: 10px 14px; }
-            .topic p { font-size: 0.94rem; }
-            .topic-action { grid-column: 1 / -1; justify-self: start; }
-            #anatomy-figure { opacity: 0.1; }
-            .link-row { grid-template-columns: 1fr; gap: 2px; }
-            .section { padding: 40px 0; }
+            .theme-toggle { width: 40px; height: 40px; margin-left: 4px; }
+            .hero { padding-top: 100px; padding-bottom: 34px; }
+            .covers { grid-template-columns: 1fr; }
+            .link-row { grid-template-columns: 1fr; gap: 2px; padding: 14px 10px; }
+            .section { padding: 38px 0; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .footer-grid > :first-child { grid-column: auto; }
+            #anatomy-figure { opacity: calc(var(--skeleton-opacity) * 0.82); }
         }
         @media (max-width: 380px) {
-            .site-nav a.nav-contact { display: none; }
+            .wrap { width: min(var(--content), 100% - 24px); }
+            .header-inner { gap: 8px; }
+            .brand { gap: 8px; }
+            .brand-mark { width: 30px; height: 30px; }
+            .brand strong { font-size: 1.22rem; }
+            .site-nav a { padding: 6px 6px; font-size: 0.74rem; }
+            .theme-toggle { width: 36px; height: 36px; margin-left: 2px; }
         }
     </style>
 
     <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1447bf27ee144931ae324db6be9a9942"}'></script><!-- End Cloudflare Web Analytics -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://drnitz.com/">
-    <meta property="og:title" content="Dr.Nitz | Anraksha">
-    <meta property="og:description" content="Dr.Nitz is a practising GP. Anraksha explains diseases in simple words: how they happen, causes, diagnosis and treatment.">
+    <meta property="og:title" content="Dr.Nitz — Take care of yourself">
+    <meta property="og:description" content="Clear, science-backed guidance to help you protect your wellness, reviewed by doctors across different specialties. Posted and managed by Dr.Nitz (Dr. Nitish Doddagoudar).">
     <meta property="og:image" content="https://drnitz.com/social_preview.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://drnitz.com/">
-    <meta name="twitter:title" content="Dr.Nitz | Anraksha">
-    <meta name="twitter:description" content="Diseases explained in simple words: how they happen, causes, diagnosis and treatment.">
+    <meta name="twitter:title" content="Dr.Nitz — Take care of yourself">
+    <meta name="twitter:description" content="Clear, science-backed guidance to help you protect your wellness, reviewed by doctors across different specialties.">
     <meta name="twitter:image" content="https://drnitz.com/social_preview.jpg">
-    <meta name="description" content="Dr.Nitz is a practising GP. Anraksha explains diseases in simple words: how they happen, causes, diagnosis and treatment.">
+    <meta name="description" content="Clear, science-backed guidance to help you protect your wellness, reviewed by doctors across different specialties. Posted and managed by Dr.Nitz (Dr. Nitish Doddagoudar).">
     <meta name="keywords" content="Anraksha, Dr.Nitz, disease explained, pathophysiology, causes, diagnosis, treatment, clinical education, patient education">
     <link rel="canonical" href="https://drnitz.com/">
     <script type="application/ld+json">
@@ -180,7 +288,7 @@
           "@type": "Person",
           "@id": "https://drnitz.com/#person",
           "name": "Dr.Nitz",
-          "alternateName": "Dr.N",
+          "alternateName": "Dr. Nitish Doddagoudar",
           "url": "https://drnitz.com/",
           "jobTitle": "General Practitioner",
           "sameAs": ["https://github.com/drnitz"]
@@ -189,8 +297,8 @@
           "@type": "WebSite",
           "@id": "https://drnitz.com/#website",
           "url": "https://drnitz.com/",
-          "name": "Dr.Nitz | Anraksha",
-          "description": "Diseases explained in simple words: how they happen, causes, diagnosis and treatment.",
+          "name": "Dr.Nitz",
+          "description": "Clear, science-backed guidance to help you protect your wellness, reviewed by doctors across different specialties.",
           "license": "https://creativecommons.org/licenses/by/4.0/",
           "publisher": { "@id": "https://drnitz.com/#person" }
         }
@@ -202,9 +310,8 @@
 <body>
     <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
         <symbol id="i-cross" viewBox="0 0 24 24"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></symbol>
-        <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
-        <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></symbol>
-        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+        <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+        <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4m11.4-11.4 1.4-1.4"/></symbol>
     </svg>
 
     <a class="skip-link" href="#main">Skip to content</a>
@@ -216,158 +323,149 @@
                 <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg></span>
                 <span><strong>Dr.Nitz</strong></span>
             </a>
-            <nav class="site-nav" aria-label="Primary">
-                <a href="#top" class="nav-top">Top</a>
-                <a href="#topics">Topics</a>
-                <a href="#about">About</a>
-                <a href="#contact" class="nav-contact">Contact</a>
-                <a class="primary" href="anraksha/">Anraksha</a>
-            </nav>
+            <div class="header-actions">
+                <nav class="site-nav" aria-label="Primary">
+                    <a href="#topics">Topics</a>
+                    <a href="#contact">Contact</a>
+                    <a href="#about">About</a>
+                </nav>
+                <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme">
+                    <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+                    <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+                </button>
+            </div>
         </div>
     </header>
 
     <main id="main" tabindex="-1">
-        <h1 class="sr-only">Dr.Nitz — Anraksha clinical education</h1>
 
         <section id="top" class="hero wrap">
-            <picture class="hero-art">
-                <source srcset="image/heartbeat.svg" media="(prefers-reduced-motion: no-preference)">
-                <img src="image/heartbeat-static.svg" alt="Heartbeat waveform" width="320" height="100">
-            </picture>
+            <div class="hero-card">
+                <p class="eyebrow">Cura Te Ipsum</p>
+                <h1>Take care of yourself.</h1>
+                <p class="hero-lead">Clear, science-backed guidance to help you protect your wellness, reviewed by doctors across different specialties. Posted and managed by <strong>Dr.Nitz</strong> (Dr. Nitish Doddagoudar).</p>
+                <p class="motto-line"><span class="latin">Primum non nocere</span> (First do no harm) — Hippocrates</p>
+            </div>
         </section>
 
         <section id="topics" class="section">
-            <div class="wrap">
+            <div class="wrap reveal">
                 <div class="section-head">
                     <div class="section-label">01 / Topics</div>
-                    <h2>What Anraksha covers.</h2>
-                    <p class="lead">Each topic explains one disease or body system in simple words: how it happens, what causes it, how it is diagnosed, and how it is treated.</p>
+                    <h2><a class="quiet-link" href="anraksha/">Anraksha</a></h2>
+                    <p class="lead">Precise, simplified guidance on different diseases: cause, signs &amp; symptoms, diagnosis, management &amp; treatment.</p>
                 </div>
-                <ul class="topics">
-                    <li class="topic">
-                        <div>
-                            <h3>Hypertension</h3>
-                            <p>High blood pressure: what it is, why it happens, how it is diagnosed, and how it is treated.</p>
-                        </div>
-                        <span class="state state-live">Live</span>
-                        <a class="topic-action" href="anraksha/hypertension/">Read guide</a>
-                    </li>
-                    <li class="topic">
-                        <div>
-                            <h3>Heart and blood vessels</h3>
-                            <p>Chest pain, heart failure and rhythm problems: causes, tests and treatment.</p>
-                        </div>
-                        <span class="state state-draft">In progress</span>
-                    </li>
-                    <li class="topic">
-                        <div>
-                            <h3>Lungs and breathing</h3>
-                            <p>Breathlessness, asthma, COPD and lung infections: what causes them and how they are managed.</p>
-                        </div>
-                        <span class="state state-draft">In progress</span>
-                    </li>
-                    <li class="topic">
-                        <div>
-                            <h3>Brain and nerves</h3>
-                            <p>Headache, stroke, seizures and nerve pain: how they are found and treated.</p>
-                        </div>
-                        <span class="state state-draft">In progress</span>
-                    </li>
-                    <li class="topic">
-                        <div>
-                            <h3>Infections</h3>
-                            <p>Common and serious infections: causes, warning signs, tests and treatment.</p>
-                        </div>
-                        <span class="state state-planned">Planned</span>
-                    </li>
-                    <li class="topic">
-                        <div>
-                            <h3>Hormones and glands</h3>
-                            <p>Diabetes, thyroid and adrenal problems: how they start and how they are managed.</p>
-                        </div>
-                        <span class="state state-planned">Planned</span>
-                    </li>
-                    <li class="topic">
-                        <div>
-                            <h3>General practice</h3>
-                            <p>Everyday clinic problems, follow-up, and when to come back.</p>
-                        </div>
-                        <span class="state state-planned">Planned</span>
-                    </li>
+                <ul class="covers">
+                    <li>Why it happens</li>
+                    <li>How to identify it early</li>
+                    <li>How it is diagnosed by a doctor</li>
+                    <li>How it is managed</li>
+                    <li>Home remedies &amp; habits along with pharmacologic treatment</li>
                 </ul>
+                <p class="note"><strong>Note:</strong> Each disease and its sub-topics has clinical notes for medical students &amp; doctors, sourced from official medical books (with its reference and link if obtained from PubMed or other official sites).</p>
+                <a class="cta" href="anraksha/">Open Anraksha →</a>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="tools-heading">
+            <div class="wrap reveal">
+                <div class="section-label">02 / Tools</div>
+                <h2 id="tools-heading">Other tools by the Founder</h2>
+                <div class="link-list">
+                    <a class="link-row" href="nnotes/">
+                        <strong>Nnotes</strong>
+                        <span>Note taking and PDF annotation app for students, with all features free and optional payment for an ad-free experience.</span>
+                    </a>
+                    <div class="link-row">
+                        <strong>YouCan</strong>
+                        <span>App to keep you focused, set countdowns and schedule your daily tasks.</span>
+                    </div>
+                    <div class="link-row">
+                        <strong>AYO</strong>
+                        <span>Under development. Personal offline calorie tracker, workout logs and wellness assist app.</span>
+                    </div>
+                    <a class="link-row" href="https://p2pcompanion.com" target="_blank" rel="noopener noreferrer">
+                        <strong>P2P Companion</strong>
+                        <span>A side project for crypto enthusiasts and P2P crypto traders.</span>
+                    </a>
+                </div>
             </div>
         </section>
 
         <section id="about" class="section">
-            <div class="wrap about-grid">
+            <div class="wrap about-grid reveal">
                 <div>
-                    <div class="section-label">02 / About</div>
+                    <div class="section-label">03 / Short About</div>
                     <div class="byline">
                         <img src="drn_avatar.jpg" alt="Portrait of Dr.Nitz" width="1600" height="1600" loading="lazy" data-fallback="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23111820'/%3E%3Ctext x='50' y='56' font-family='sans-serif' font-size='30' fill='%2366FCF1' text-anchor='middle'%3EDr.N%3C/text%3E%3C/svg%3E">
-                        <div><strong>Dr.Nitz</strong><span>General practitioner, MBBS</span></div>
+                        <div>
+                            <strong>Dr. Nitz</strong>
+                            <span>General Practitioner (India) · MBBS, Reg No: 200188 · Preparing MD</span>
+                        </div>
                     </div>
-                    <h2>Written by a GP.</h2>
-                    <p class="lead">Anraksha is a personal project, not a finished course. Topics are written and reviewed one at a time. Corrections and topic requests go to email.</p>
-                    <blockquote class="quote">"Medicine is my full-time vocation, while coding is my fun sandbox. I'm an enthusiast who learns by building real tools — and by relying on brilliant collaborators like Lead Developer Harshita to make things work reliably."</blockquote>
-                    <p class="about-meta">Preparing for medical residency and the AHIMA CCS exam.</p>
+                    <p class="about-text">Medicine is my full-time vocation, while coding is my fun hobby. I'm an enthusiast who learns by exploring tech — and relying on brilliant minds like Harshita to make these tech things work reliably.</p>
                 </div>
-                <aside class="notice" aria-label="Medical disclaimer">
+                <aside class="notice" aria-label="Medical advice warning">
                     <h3>Not medical advice</h3>
                     <p>This is education, not a consultation. It is not tailored to your history. If a symptom worries you, contact a clinician or your local emergency number.</p>
                 </aside>
             </div>
         </section>
 
-        <section class="elsewhere" aria-label="Other tools">
-            <div class="wrap">
-                <div class="section-label">Elsewhere</div>
-                <div class="link-list">
-                    <a class="link-row" href="nnotes/">
-                        <strong>Nnotes</strong>
-                        <span>Android handwriting app. Recognition runs on the device; notes stay on the phone. Lead Dev: Harshita.</span>
-                    </a>
-                    <a class="link-row" href="https://p2pcompanion.com" target="_blank" rel="noopener noreferrer">
-                        <strong>P2P Companion</strong>
-                        <span>Live P2P crypto rates and spreads across 6 exchanges and 80+ fiat currencies.</span>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="section">
-            <div class="wrap contact">
-                <div>
-                    <div class="section-label">03 / Contact</div>
-                    <h2>Send a correction.</h2>
-                    <p class="lead">If something is unclear, out of date, or wrong, email is the fastest route. Include the topic and the sentence.</p>
-                </div>
-                <div class="contact-links">
-                    <a href="mailto:drnitz@proton.me"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> drnitz@proton.me</a>
-                    <a href="https://x.com/14itish" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg> X / Twitter</a>
-                    <a href="https://t.me/Niti0014" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg> Telegram</a>
-                </div>
-            </div>
-        </section>
     </main>
 
-    <footer class="site-footer">
-        <div class="wrap footer-inner">
-            <div>
-                <div class="motto">PRIMUM NON NOCERE.</div>
-                <p class="footer-note">Clinical education by Dr.Nitz.</p>
+    <footer class="site-footer" id="contact">
+        <div class="wrap footer-grid reveal">
+            <div class="footer-col">
+                <p class="footer-note">2026 Dr.Nitz. Written content licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>. Share and adapt with credit.</p>
+                <p class="motto">PRIMUM NON NOCERE.</p>
             </div>
-            <nav class="footer-links" aria-label="Footer">
-                <a href="anraksha/">Anraksha</a>
-                <a href="#topics">Topics</a>
-                <a href="nnotes/">Nnotes</a>
-                <a href="privacy/">Privacy</a>
-                <a href="https://github.com/drnitz" target="_blank" rel="noopener noreferrer">GitHub</a>
-            </nav>
-            <div class="copyright">© 2026 Dr.Nitz. Written content licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>. Share and adapt with credit.</div>
+            <div class="footer-col">
+                <span class="section-label">Contact</span>
+                <ul class="contact-list">
+                    <li><a href="mailto:contact@drnitz.com">contact@drnitz.com</a></li>
+                    <li><a href="tel:9164762146">9164762146</a></li>
+                    <li><a href="https://t.me/DR_nitz" target="_blank" rel="noopener noreferrer">Tg: @DR_nitz</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <span class="section-label">Medical advice warning</span>
+                <p>Nothing here replaces a consultation with your own doctor. For emergencies, call your local emergency number.</p>
+            </div>
         </div>
     </footer>
 
     <script>
+        const root = document.documentElement;
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        // Theme toggle
+        const themeToggle = document.getElementById('theme-toggle');
+        const themeMeta = document.getElementById('theme-color');
+        const systemLight = window.matchMedia('(prefers-color-scheme: light)');
+
+        function applyTheme(theme, persist) {
+            root.dataset.theme = theme;
+            if (themeMeta) themeMeta.content = theme === 'light' ? '#f3f5f4' : '#0b0c10';
+            themeToggle.setAttribute('aria-label', theme === 'light' ? 'Switch to dark theme' : 'Switch to light theme');
+            if (persist) {
+                try { localStorage.setItem('theme', theme); } catch (e) {}
+            }
+        }
+
+        applyTheme(root.dataset.theme === 'light' ? 'light' : 'dark', false);
+
+        themeToggle.addEventListener('click', () => {
+            applyTheme(root.dataset.theme === 'light' ? 'dark' : 'light', true);
+        });
+
+        systemLight.addEventListener('change', (e) => {
+            let stored = null;
+            try { stored = localStorage.getItem('theme'); } catch (err) {}
+            if (!stored) applyTheme(e.matches ? 'light' : 'dark', false);
+        });
+
+        // Image fallback
         function imgError(img) {
             if (img.dataset.fallback) img.src = img.dataset.fallback;
             else img.classList.add('is-hidden');
@@ -377,15 +475,88 @@
             else img.addEventListener('error', () => imgError(img));
         });
 
-        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        // Reveal sections on scroll
+        const reveals = document.querySelectorAll('.reveal');
+        if (!reduceMotion && 'IntersectionObserver' in window) {
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        io.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+            reveals.forEach(el => io.observe(el));
+        } else {
+            reveals.forEach(el => el.classList.add('is-visible'));
+        }
 
-        const anatomyFig = document.getElementById('anatomy-figure');
-        if (!reduceMotion) {
-            document.addEventListener('mousemove', (e) => {
-                const x = (e.clientX / window.innerWidth - 0.5) * 36;
-                const y = (e.clientY / window.innerHeight - 0.5) * 36;
-                anatomyFig.style.transform = `translate(calc(-50% + ${x}px), calc(-50% + ${y}px))`;
+        // Scrollspy for nav
+        const navLinks = [...document.querySelectorAll('.site-nav a')];
+        const spyTargets = ['top', 'topics', 'about', 'contact']
+            .map(id => document.getElementById(id))
+            .filter(Boolean);
+
+        let spyTicking = false;
+        let clickLock = null;
+
+        function setActive(activeLink) {
+            navLinks.forEach(link => {
+                const active = link === activeLink;
+                link.classList.toggle('is-active', active);
+                if (active) link.setAttribute('aria-current', 'true');
+                else link.removeAttribute('aria-current');
             });
+        }
+
+        function updateSpy() {
+            spyTicking = false;
+            if (clickLock) return;
+            const topEdge = 72;
+            const bottomEdge = window.innerHeight;
+            let best = null;
+            let bestVisible = 0;
+            spyTargets.forEach(section => {
+                const rect = section.getBoundingClientRect();
+                const visible = Math.min(rect.bottom, bottomEdge) - Math.max(rect.top, topEdge);
+                if (visible > bestVisible) { bestVisible = visible; best = section; }
+            });
+            const activeLink = best ? navLinks.find(link => link.getAttribute('href') === '#' + best.id) : null;
+            setActive(activeLink);
+        }
+        function requestSpy() {
+            if (!spyTicking) { spyTicking = true; requestAnimationFrame(updateSpy); }
+        }
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                clickLock = link;
+                setActive(link);
+            });
+        });
+        ['wheel', 'touchmove', 'keydown'].forEach(evt => {
+            window.addEventListener(evt, () => { clickLock = null; }, { passive: true });
+        });
+        window.addEventListener('pointerdown', (e) => {
+            if (!e.target.closest || !e.target.closest('.site-nav')) clickLock = null;
+        });
+        window.addEventListener('scroll', requestSpy, { passive: true });
+        window.addEventListener('resize', requestSpy);
+        updateSpy();
+
+        // Skeleton background parallax
+        const anatomyFig = document.getElementById('anatomy-figure');
+        if (!reduceMotion && window.matchMedia('(pointer: fine)').matches) {
+            let raf = null, tx = 0, ty = 0;
+            window.addEventListener('pointermove', (e) => {
+                tx = (e.clientX / window.innerWidth - 0.5) * 36;
+                ty = (e.clientY / window.innerHeight - 0.5) * 36;
+                if (!raf) {
+                    raf = requestAnimationFrame(() => {
+                        anatomyFig.style.transform = `translate(calc(-50% + ${tx}px), calc(-50% + ${ty}px))`;
+                        raf = null;
+                    });
+                }
+            }, { passive: true });
         }
     </script>
 </body>
