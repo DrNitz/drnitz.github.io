@@ -5,7 +5,7 @@
 ## Anraksha
 
 - [Anraksha](https://drnitz.com/anraksha/): Precise, simplified guidance on different diseases: cause, signs & symptoms, diagnosis, management & treatment.
-- Note: Each disease and its sub-topics has clinical notes for medical students & doctors, sourced from official medical books (with its reference and link if obtained from PubMed or other official sites).
+- Note: Each disease and its sub-topics have clinical notes for medical students & doctors, sourced from official medical books (with their references and links if obtained from PubMed or other official sites).
 
 ## Projects
 
