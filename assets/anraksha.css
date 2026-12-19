@@ -64,6 +64,8 @@ input[type="checkbox"]:focus-visible, input[type="radio"]:focus-visible {
 
 /* Hero */
 .hero { display: grid; grid-template-columns: 1.05fr .95fr; gap: 72px; align-items: center; padding: 88px 0 72px; }
+.hero-simple { grid-template-columns: 1fr; padding: 72px 0 48px; }
+.hero-simple .deck { max-width: 64ch; }
 .kicker { display: flex; align-items: center; gap: 12px; color: var(--teal); font-size: .75rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
 .kicker::before { content: ''; width: 28px; height: 2px; background: var(--teal); }
 h1 { font-family: var(--font-head); font-size: clamp(2.6rem, 5vw, 4rem); line-height: 1.06; letter-spacing: -.025em; font-weight: 700; margin: 22px 0 4px; }
@@ -120,6 +122,13 @@ h1 em { font-style: italic; color: var(--teal-dark); }
 
 /* Sections */
 .section { padding: 88px 0; }
+.simple-section { padding: 24px 0 72px; }
+
+.covers { list-style: none; padding: 0; margin: 24px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; }
+.covers li { display: flex; gap: 10px; align-items: baseline; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .94rem; }
+.covers li::before { content: "→"; color: var(--teal); font-size: .9rem; flex: none; }
+.note { margin-top: 24px; max-width: 72ch; color: var(--ink-soft); font-size: .82rem; line-height: 1.6; border-left: 2px solid var(--teal); padding-left: 14px; }
+.note strong { color: var(--ink); font-weight: 700; }
 .section-head { max-width: 620px; margin-bottom: 40px; }
 .section-no { font-size: .75rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--teal); }
 h2 { font-family: var(--font-head); font-size: clamp(2.1rem, 4vw, 3rem); line-height: 1.12; letter-spacing: -.02em; margin: 12px 0 14px; }
@@ -166,6 +175,11 @@ h2 { font-family: var(--font-head); font-size: clamp(2.1rem, 4vw, 3rem); line-he
 .footer-links a:hover { color: #fff; text-decoration: underline; }
 .footer-note { width: 100%; border-top: 1px solid rgba(255,255,255,.16); padding-top: 20px; font-size: .82rem; color: #9FB7BD; }
 .footer-note em { font-family: var(--font-head); font-size: 1.05rem; color: #fff; }
+.footer-note a { color: #C7D9DC; }
+.footer-note a:hover { color: #fff; }
+.footer-contact { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 8px; }
+.footer-contact a { text-decoration: none; }
+.footer-contact a:hover { text-decoration: underline; }
 
 @media (max-width: 960px) {
     .hero { grid-template-columns: 1fr; gap: 40px; padding-top: 56px; }
@@ -191,7 +205,7 @@ h2 { font-family: var(--font-head); font-size: clamp(2.1rem, 4vw, 3rem); line-he
 }
 
 /* ---------------------------------------------------------------------------
-   Topic article pages (e.g. /anraksha/hypertension/) — reused by future topics
+   Topic article pages (e.g. /anraksha/<topic>/) — reused by future topics
    --------------------------------------------------------------------------- */
 
 .breadcrumb { font-size: .8rem; color: var(--ink-soft); padding: 22px 0 0; }
@@ -260,5 +274,5 @@ h2 { font-family: var(--font-head); font-size: clamp(2.1rem, 4vw, 3rem); line-he
 .refs li { margin: .4em 0; }
 
 @media (max-width: 960px) {
-    .fig-grid, .downloads { grid-template-columns: 1fr; }
+    .covers, .fig-grid, .downloads { grid-template-columns: 1fr; }
 }

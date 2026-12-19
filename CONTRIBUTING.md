@@ -16,8 +16,7 @@ Because a custom domain is configured in `CNAME`, relative links work locally bu
 | Path | Purpose |
 |---|---|
 | `index.html` | Portfolio landing page |
-| `anraksha/index.html` | Anraksha by Dr.Nitz — served at `/anraksha/` (in development) |
-| `anraksha/hypertension/` | Hypertension masterclass topic — `/anraksha/hypertension/` |
+| `anraksha/index.html` | Anraksha by Dr.Nitz — served at `/anraksha/` |
 | `nnotes/index.html` | Nnotes app showcase — `/nnotes/` |
 | `nnotes/privacy/index.html` | Nnotes policy/terms — `/nnotes/privacy/` |
 | `privacy/index.html` | Website privacy policy — `/privacy/` |

@@ -39,8 +39,7 @@ Relative links work locally; canonical and social URLs point at the production d
 | File | What it is |
 |---|---|
 | `index.html` | Portfolio landing page — bio, project cards, contact |
-| `anraksha/index.html` | Anraksha by Dr.Nitz — health notes and early signs (in development); served at `/anraksha/` |
-| `anraksha/hypertension/` | Hypertension masterclass — 30-slide deck, notes and diagrams; served at `/anraksha/hypertension/` |
+| `anraksha/index.html` | Anraksha by Dr.Nitz — precise, simplified guidance on different diseases; served at `/anraksha/` |
 | `nnotes/index.html` | Nnotes Android app showcase — `/nnotes/` |
 | `nnotes/privacy/index.html` | Nnotes app privacy policy and terms — `/nnotes/privacy/` (linked from Google Play) |
 | `privacy/index.html` | Privacy policy for this website — `/privacy/` |
