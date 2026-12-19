@@ -109,56 +109,52 @@
         @media (prefers-reduced-motion: no-preference) {
             .site-header { transition: background-color 0.25s ease, border-color 0.25s ease; }
         }
-        .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 68px; }
-        .brand { display: flex; align-items: center; gap: 12px; flex: none; border-radius: 8px; }
+        .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 56px; }
+        .brand { display: flex; align-items: center; gap: 10px; flex: none; border-radius: 8px; }
         .brand-mark {
-            width: 34px; height: 34px; border: 1px solid var(--border); border-radius: 9px;
+            width: 30px; height: 30px; border: 1px solid var(--border); border-radius: 8px;
             display: grid; place-items: center; color: var(--accent); background: var(--surface);
         }
-        .brand-mark .icon { width: 17px; height: 17px; }
-        .brand strong { display: block; white-space: nowrap; font-family: var(--font-display); font-size: 1.45rem; line-height: 1; letter-spacing: 0.01em; }
+        .brand-mark .icon { width: 15px; height: 15px; }
+        .brand strong { display: block; white-space: nowrap; font-family: var(--font-display); font-size: 1.28rem; line-height: 1; letter-spacing: 0.01em; }
         .header-actions { display: flex; align-items: center; gap: 4px; }
         .site-nav { display: flex; gap: 4px; align-items: center; }
-        .site-nav a { padding: 9px 12px; border-radius: 7px; font-size: 0.86rem; font-weight: 500; color: var(--muted); transition: color 0.2s ease, background-color 0.2s ease; }
+        .site-nav a { padding: 7px 10px; border-radius: 7px; font-size: 0.82rem; font-weight: 500; color: var(--muted); transition: color 0.2s ease, background-color 0.2s ease; }
         .site-nav a:hover { color: var(--text); background: var(--surface); }
         .site-nav a.is-active { color: var(--text); background: var(--surface); box-shadow: inset 0 -2px 0 var(--accent); }
 
         .theme-toggle {
             display: inline-grid; place-items: center; flex: none;
-            width: 38px; height: 38px; margin-left: 4px;
+            width: 34px; height: 34px; margin-left: 4px;
             border: 1px solid var(--border); border-radius: 8px;
             background: var(--surface); color: var(--muted);
             transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
         }
         .theme-toggle:hover { color: var(--text); border-color: var(--accent-deep); background: var(--surface-hover); }
-        .theme-toggle .icon { width: 17px; height: 17px; }
+        .theme-toggle .icon { width: 15px; height: 15px; }
         .theme-toggle .icon-sun { display: none; }
         :root[data-theme="light"] .theme-toggle .icon-sun { display: block; }
         :root[data-theme="light"] .theme-toggle .icon-moon { display: none; }
 
         /* Hero */
-        .hero { padding-top: 116px; padding-bottom: 44px; }
-        .hero-card {
-            border: 1px solid var(--border);
-            border-radius: 18px;
-            background: var(--surface);
-            padding: clamp(26px, 4.2vw, 52px);
-        }
-        @media (prefers-reduced-motion: no-preference) {
-            .hero-card { transition: background-color 0.25s ease, border-color 0.25s ease; }
-        }
-        .eyebrow { color: var(--accent-deep); font-size: 0.76rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; }
+        .hero { padding-top: 100px; padding-bottom: 44px; }
         h1 {
             font-family: var(--font-display);
-            font-size: clamp(2.5rem, 6.4vw, 4.4rem);
-            line-height: 1.02;
-            letter-spacing: -0.02em;
+            font-size: clamp(3rem, 8vw, 5.8rem);
+            line-height: 0.98;
+            letter-spacing: -0.025em;
             font-weight: 600;
-            margin: 14px 0 18px;
+            margin: 0 0 8px;
         }
-        .hero-lead { color: var(--muted); max-width: 64ch; font-size: 1rem; }
-        .hero-lead strong { color: var(--text); font-weight: 700; }
-        .motto-line { margin-top: 28px; color: var(--muted); font-size: 0.92rem; }
+        .hero-meaning {
+            font-family: var(--font-display);
+            font-style: italic;
+            font-size: clamp(1.1rem, 2.2vw, 1.5rem);
+            color: var(--muted);
+            letter-spacing: 0.01em;
+        }
+        .hero-lead { margin-top: 26px; color: var(--muted); max-width: 64ch; font-size: 1rem; }
+        .motto-line { margin-top: 24px; color: var(--muted); font-size: 0.92rem; }
         .motto-line .latin { font-family: var(--font-display); font-style: italic; font-size: 1.22rem; color: var(--text); letter-spacing: 0.02em; }
 
         /* Sections */
@@ -203,18 +199,12 @@
         a.link-row:hover span { color: var(--text); }
 
         /* About */
-        .about-grid { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 40px; align-items: start; }
         .byline { display: flex; align-items: center; gap: 16px; margin: 20px 0 22px; }
         .byline img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: center; border: 1px solid var(--border); }
         .byline strong { display: block; font-family: var(--font-display); font-size: 1.2rem; line-height: 1.2; }
         .byline span { display: block; color: var(--muted); font-size: 0.82rem; }
         .about-text { font-size: 1.08rem; color: var(--text); max-width: 56ch; }
-        .notice { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 22px; }
-        @media (prefers-reduced-motion: no-preference) {
-            .notice { transition: background-color 0.25s ease, border-color 0.25s ease; }
-        }
-        .notice h3 { font-size: 0.95rem; margin: 0 0 8px; color: var(--text); font-weight: 700; }
-        .notice p { color: var(--muted); font-size: 0.87rem; margin: 0; }
+        .about-credit { margin-top: 12px; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.01em; }
 
         /* Reveal on scroll */
         .js .reveal { opacity: 0; transform: translateY(10px); }
@@ -237,17 +227,16 @@
         }
 
         @media (max-width: 900px) {
-            .about-grid { grid-template-columns: 1fr; gap: 26px; }
             .footer-grid { grid-template-columns: 1fr 1fr; gap: 26px; }
             .footer-grid > :first-child { grid-column: 1 / -1; }
         }
         @media (max-width: 640px) {
             .wrap { width: min(var(--content), 100% - 32px); }
-            .header-inner { gap: 10px; min-height: 62px; }
+            .header-inner { gap: 10px; min-height: 54px; }
             .site-nav { gap: 0; }
             .site-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 7px 8px; font-size: 0.8rem; }
-            .theme-toggle { width: 40px; height: 40px; margin-left: 4px; }
-            .hero { padding-top: 100px; padding-bottom: 34px; }
+            .theme-toggle { width: 38px; height: 38px; margin-left: 4px; }
+            .hero { padding-top: 88px; padding-bottom: 34px; }
             .covers { grid-template-columns: 1fr; }
             .link-row { grid-template-columns: 1fr; gap: 2px; padding: 14px 10px; }
             .section { padding: 38px 0; }
@@ -340,12 +329,10 @@
     <main id="main" tabindex="-1">
 
         <section id="top" class="hero wrap">
-            <div class="hero-card">
-                <p class="eyebrow">Cura Te Ipsum</p>
-                <h1>Take care of yourself.</h1>
-                <p class="hero-lead">Clear, science-backed guidance to help you protect your wellness, reviewed by doctors across different specialties. Posted and managed by <strong>Dr.Nitz</strong> (Dr. Nitish Doddagoudar).</p>
-                <p class="motto-line"><span class="latin">Primum non nocere</span> (First do no harm) — Hippocrates</p>
-            </div>
+            <h1>Cura Te Ipsum</h1>
+            <p class="hero-meaning">Take care of yourself.</p>
+            <p class="hero-lead">Clear, science-backed guidance to help you protect your wellness, reviewed by doctors across different specialties.</p>
+            <p class="motto-line"><span class="latin">Primum non nocere</span> (First do no harm) — Hippocrates</p>
         </section>
 
         <section id="topics" class="section">
@@ -393,22 +380,17 @@
         </section>
 
         <section id="about" class="section">
-            <div class="wrap about-grid reveal">
-                <div>
-                    <div class="section-label">03 / Short About</div>
-                    <div class="byline">
-                        <img src="drn_avatar.jpg" alt="Portrait of Dr.Nitz" width="1600" height="1600" loading="lazy" data-fallback="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23111820'/%3E%3Ctext x='50' y='56' font-family='sans-serif' font-size='30' fill='%2366FCF1' text-anchor='middle'%3EDr.N%3C/text%3E%3C/svg%3E">
-                        <div>
-                            <strong>Dr. Nitz</strong>
-                            <span>General Practitioner (India) · MBBS, Reg No: 200188 · Preparing MD</span>
-                        </div>
+            <div class="wrap about reveal">
+                <div class="section-label">03 / Short About</div>
+                <div class="byline">
+                    <img src="drn_avatar.jpg" alt="Portrait of Dr.Nitz" width="1600" height="1600" loading="lazy" data-fallback="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23111820'/%3E%3Ctext x='50' y='56' font-family='sans-serif' font-size='30' fill='%2366FCF1' text-anchor='middle'%3EDr.N%3C/text%3E%3C/svg%3E">
+                    <div>
+                        <strong>Dr. Nitz</strong>
+                        <span>General Practitioner · KMC Reg No: 200188 · Preparing MD</span>
                     </div>
-                    <p class="about-text">Medicine is my full-time vocation, while coding is my fun hobby. I'm an enthusiast who learns by exploring tech — and relying on brilliant minds like Harshita to make these tech things work reliably.</p>
                 </div>
-                <aside class="notice" aria-label="Medical advice warning">
-                    <h3>Not medical advice</h3>
-                    <p>This is education, not a consultation. It is not tailored to your history. If a symptom worries you, contact a clinician or your local emergency number.</p>
-                </aside>
+                <p class="about-text">Medicine is my full-time vocation, while coding is my fun hobby. I'm an enthusiast who learns by exploring tech — and relying on brilliant minds like Harshita to make these tech things work reliably.</p>
+                <p class="about-credit">Posted and managed by Dr.Nitz (Dr. Nitish Doddagoudar).</p>
             </div>
         </section>
 
