@@ -1,131 +1,143 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
 <title>Guides | Dr.Nitz</title>
 <meta name="description" content="Short, practical guides from Dr.Nitz for students and Aspirant's. Start with how to incorporate a study habit you can follow.">
+<link rel="icon" href="../image/icon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/base.css">
+<link rel="stylesheet" href="../assets/site.css">
+<meta name="theme-color" id="theme-color" content="#0c1215">
+<script>
+  (function () {
+    var root = document.documentElement;
+    root.classList.add('js');
+    var stored = null;
+    try { stored = localStorage.getItem('theme'); } catch (e) {}
+    var theme = stored === 'light' || stored === 'dark'
+      ? stored
+      : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+    root.dataset.theme = theme;
+    var meta = document.getElementById('theme-color');
+    if (meta) meta.content = theme === 'light' ? '#f6f5f0' : '#0c1215';
+  })();
+</script>
 <style>
-  :root {
-    --desk: #e8edf2;
-    --card: #ffffff;
-    --ink: #1b2a41;
-    --muted: #586374;
-    --accent: #24468a;
-    --ruling: #d3deea;
-    --margin: #e08a8a;
-    --edge: #c3cfdc;
-    --line: 22px;
+  .guides-page { padding: 56px 0 72px; }
+  .guides-head { margin-bottom: 32px; }
+  .guides-head h1 {
+    font-size: clamp(2.5rem, 5vw, 3.6rem);
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: -0.025em;
+    margin-bottom: 10px;
   }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --desk: #13171c;
-      --card: #1c222a;
-      --ink: #e6ebf2;
-      --muted: #9aa6b5;
-      --accent: #93b4ff;
-      --ruling: #2a3440;
-      --margin: #8a4a4a;
-      --edge: #2c3641;
-    }
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0;
-    background: var(--desk);
-    color: var(--ink);
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-    font-size: 14px;
-    line-height: var(--line);
-  }
-  .wrap { max-width: 860px; margin: 0 auto; padding: 1.75rem 1rem 2rem; }
-
-  header { margin-bottom: 1.5rem; }
-  h1, h2 { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
-  h1 { font-size: 1.6rem; line-height: 1.2; margin: 0 0 0.25rem; }
-  .lede { margin: 0; color: var(--muted); }
-
+  .lede { color: var(--text-soft); font-size: 1.06rem; }
   .grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: 1.5rem 1.25rem;
+    gap: 20px;
     list-style: none;
-    margin: 0;
-    padding: 0 6px 6px 0;
+    padding: 0;
   }
-
   .card {
-    position: relative;
-    display: block;
+    display: flex;
+    flex-direction: column;
     height: 100%;
-    background: var(--card);
-    border: 1px solid var(--edge);
-    border-radius: 3px;
-    box-shadow: 4px 4px 0 var(--edge);
+    background: var(--surface-card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent-line);
+    border-radius: var(--radius-md);
+    padding: 26px 26px 22px;
     color: inherit;
-    text-decoration: none;
-    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
   }
-  .card::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    left: 30px;
-    width: 1px;
-    background: var(--margin);
+  .card:hover {
+    border-color: var(--accent-line);
+    border-left-color: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
   }
-  .card:hover { border-color: var(--accent); box-shadow: 4px 4px 0 var(--accent); }
+  .card h2 {
+    font-family: var(--font-display);
+    font-size: 1.45rem;
+    line-height: 1.2;
+    margin: 0 0 10px;
+    transition: color 0.18s ease;
+  }
   .card:hover h2 { color: var(--accent); }
-  .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-
-  .head { padding: 10px 14px 8px 44px; border-bottom: 2px solid var(--margin); }
-  h2 { font-size: 1.2rem; line-height: 1.3; margin: 0; }
-
-  .body {
-    padding: 0 14px 0 44px;
-    background-image: repeating-linear-gradient(
-      to bottom,
-      transparent 0,
-      transparent calc(var(--line) - 1px),
-      var(--ruling) calc(var(--line) - 1px),
-      var(--ruling) var(--line)
-    );
+  .card p { color: var(--text-soft); font-size: 0.94rem; line-height: 1.62; }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    margin-top: auto;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: var(--muted);
   }
-  .body p { margin: 0; }
-  .meta { display: flex; flex-wrap: wrap; gap: 0 14px; color: var(--muted); font-size: 13px; }
-  .meta em { font-style: italic; }
-
-  footer { margin-top: 1.25rem; color: var(--muted); font-size: 13px; }
+  .meta em { font-style: italic; color: var(--accent); }
+  .guides-footer {
+    text-align: center;
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+    padding: 24px 0;
+  }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <h1>Guides</h1>
-    <p class="lede">Short, practical guides for Aspirant's, by Dr.Nitz.</p>
-  </header>
-
-  <main>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+  <symbol id="i-cross" viewBox="0 0 24 24"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4m11.4-11.4 1.4-1.4"/></symbol>
+</svg>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="Dr.Nitz — home">
+      <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg></span>
+      <span class="brand-text"><strong>Dr.Nitz</strong></span>
+    </a>
+    <div class="header-actions">
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../anraksha/">Anraksha</a>
+        <a href="../nnotes/">Nnotes</a>
+        <a href="../index.html">Dr.Nitz</a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme">
+        <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <div class="wrap guides-page">
+    <div class="guides-head">
+      <h1>Guides</h1>
+      <p class="lede">Short, practical guides for Aspirant's, by Dr.Nitz.</p>
+    </div>
     <ul class="grid">
       <li>
         <a class="card" href="https://drnitz.com/guide-sponsored/study-routine.html">
-          <div class="head">
-            <h2>Developing a Study Routine </h2>
-          </div>
-          <div class="body">
-            <p>How to plan around your everyday routine, test yourself instead of rereading, and review over time.</p>
-            <p class="meta"><span>Study habits</span><span>3 min read</span><em>Sponsored</em></p>
-          </div>
+          <h2>Developing a Study Routine </h2>
+          <p>How to plan around your everyday routine, test yourself instead of rereading, and review over time.</p>
+          <div class="meta"><span>Study habits</span><span>3 min read</span><em>Sponsored</em></div>
         </a>
       </li>
     </ul>
-  </main>
-
-  <footer>Cure. Code. Create.</footer>
-</div>
+  </div>
+</main>
+<footer class="site-footer guides-footer">Cure. Code. Create.</footer>
+<script src="../assets/site.js" defer></script>
 </body>
 </html>
-

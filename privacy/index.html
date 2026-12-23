@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -24,164 +24,193 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../assets/base.css">
+    <link rel="stylesheet" href="../assets/site.css">
     <link rel="icon" href="../image/icon.jpg">
 
+    <meta name="theme-color" id="theme-color" content="#0c1215">
+    <script>
+        (function () {
+            var root = document.documentElement;
+            root.classList.add('js');
+            var stored = null;
+            try { stored = localStorage.getItem('theme'); } catch (e) {}
+            var theme = stored === 'light' || stored === 'dark'
+                ? stored
+                : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+            root.dataset.theme = theme;
+            var meta = document.getElementById('theme-color');
+            if (meta) meta.content = theme === 'light' ? '#f6f5f0' : '#0c1215';
+        })();
+    </script>
+
     <style>
-        :root {
-            --bg-color: #0b0c10;
-            --paper: #e9e6dd;
-            --paper-muted: #b6b2a8;
-            --accent-teal: #66FCF1;
-            --rule: rgba(233, 230, 221, 0.18);
-            --font-doc: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
-            --font-ui: 'Plus Jakarta Sans', sans-serif;
-        }
-
-        body {
-            background-color: var(--bg-color);
-            color: var(--paper);
-            font-family: var(--font-doc);
-            line-height: 1.75;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        .container {
-            max-width: 760px;
-            margin: 0 auto;
-            padding: 72px 24px 88px;
-        }
-
-        a {
-            cursor: pointer;
-            color: var(--accent-teal);
-            text-decoration: underline;
-            text-decoration-thickness: 1px;
-            text-underline-offset: 3px;
-            text-decoration-color: rgba(102, 252, 241, 0.45);
-            transition: color 0.15s ease, text-decoration-color 0.15s ease;
-        }
-
-        a:hover { text-decoration-color: var(--accent-teal); }
-
-        a:focus-visible {
-            outline: 2px solid var(--accent-teal);
-            outline-offset: 4px;
-            border-radius: 1px;
-            text-decoration-color: var(--accent-teal);
+        .doc-page {
+            padding: 56px 0 76px;
         }
 
         .back-link {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            min-height: 44px;
-            color: var(--paper);
-            font-family: var(--font-ui);
-            font-size: 0.9375rem;
-            font-weight: 600;
-            text-decoration: none;
-            margin-bottom: 44px;
+            min-height: 40px;
+            color: var(--text-soft);
+            font-size: 0.88rem;
+            font-weight: 700;
+            margin-bottom: 28px;
+            transition: color 0.18s ease;
         }
 
-        .back-link:hover,
-        .back-link:focus-visible { color: var(--accent-teal); }
-        .back-link svg { flex: none; }
+        .back-link:hover {
+            color: var(--accent);
+        }
 
-        h1 {
-            font-size: clamp(2rem, 4.5vw, 2.75rem);
-            font-weight: 700;
-            line-height: 1.2;
-            letter-spacing: -0.015em;
-            color: var(--paper);
+        .doc-page h1 {
+            font-size: clamp(2.5rem, 5.2vw, 3.6rem);
+            font-weight: 600;
+            line-height: 1.06;
+            letter-spacing: -0.025em;
             margin-bottom: 14px;
         }
 
-        h1 span { color: var(--accent-teal); }
+        .doc-page h1 span {
+            color: var(--accent);
+        }
 
         .meta {
-            font-family: var(--font-ui);
-            font-size: 0.9375rem;
-            color: var(--paper-muted);
+            font-family: var(--font-mono);
+            font-size: 0.8rem;
+            color: var(--muted);
             line-height: 1.6;
-            margin-bottom: 28px;
+            margin-bottom: 24px;
         }
 
-        h2 {
-            font-size: 1.25rem;
+        .scope-callout {
+            padding: 16px 20px;
+            border-left: 3px solid var(--accent);
+            border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+            background: var(--accent-wash);
+            color: var(--text-soft);
+            font-size: 0.94rem;
+            margin-bottom: 36px;
+        }
+
+        .scope-callout strong {
+            color: var(--text);
+        }
+
+        .content-box {
+            border-top: 1px solid var(--border);
+        }
+
+        .doc-section {
+            padding: 28px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .doc-section h2 {
+            font-family: var(--font-display);
+            font-size: clamp(1.38rem, 2.5vw, 1.65rem);
             font-weight: 700;
-            line-height: 1.35;
-            color: var(--paper);
-            border-top: 1px solid var(--rule);
-            padding-top: 28px;
-            margin-top: 36px;
-            margin-bottom: 12px;
+            line-height: 1.22;
+            margin: 0 0 10px;
         }
 
-        p {
-            font-size: 1.0625rem;
-            color: var(--paper-muted);
-            max-width: 68ch;
-            margin-bottom: 20px;
+        .doc-section p {
+            font-size: 1rem;
+            color: var(--text-soft);
+            max-width: 66ch;
+            line-height: 1.74;
         }
 
-        p strong { color: var(--paper); font-weight: 700; }
-
-        footer {
-            margin-top: 72px;
-            border-top: 1px solid var(--rule);
-            padding-top: 28px;
+        .doc-footer-simple {
             text-align: center;
-            font-family: var(--font-ui);
-            font-size: 0.8125rem;
-            color: var(--paper-muted);
+            padding: 28px 0;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 0.84rem;
         }
 
-        @media (max-width: 768px) {
-            .container { padding: 48px 20px 64px; }
-            h2 { margin-top: 32px; padding-top: 24px; }
-            footer { margin-top: 56px; }
-        }
-
-        @media (max-width: 480px) {
-            .container { padding: 36px 16px 56px; }
-            p { font-size: 1rem; }
-            h2 { font-size: 1.125rem; }
-            .back-link { margin-bottom: 32px; }
+        @media (max-width: 680px) {
+            .doc-page { padding: 36px 0 56px; }
+            .back-link { margin-bottom: 20px; }
+            .doc-section { padding: 22px 0; }
         }
     </style>
 </head>
 <body>
-    <div class="container">
-    <main>
-        <a href="../index.html" class="back-link"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 8H3.5M7 3.5 3 8l4 4.5"/></svg>Back to Portfolio</a>
+    <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+        <symbol id="i-cross" viewBox="0 0 24 24"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></symbol>
+        <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+        <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4m11.4-11.4 1.4-1.4"/></symbol>
+    </svg>
 
-        <h1>Privacy <span>Policy</span></h1>
-        <p class="meta">Effective Date: August 2026 &middot; Last updated: 20 November 2026</p>
-        <p><strong>Scope:</strong> This policy covers the website at drnitz.com. The separate <a href="../nnotes/privacy/">Nnotes App Privacy Policy &amp; Terms</a> governs the Nnotes Android application.</p>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-        <div class="content-box">
-            <h2>1. Information We Collect</h2>
-            <p>This is a personal portfolio website. We do not actively collect, store, or process any personally identifiable information (PII) from visitors. You can browse the site completely anonymously.</p>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="../index.html" aria-label="Dr.Nitz — home">
+                <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg></span>
+                <span class="brand-text"><strong>Dr.Nitz</strong></span>
+            </a>
+            <div class="header-actions">
+                <nav class="site-nav" aria-label="Primary">
+                    <a href="../anraksha/">Anraksha</a>
+                    <a href="../nnotes/">Nnotes</a>
+                    <a href="./" aria-current="page">Privacy</a>
+                </nav>
+                <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme">
+                    <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+                    <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
 
-            <h2>2. Analytics and Tracking</h2>
-            <p>We may use basic, privacy-friendly analytics services (like Cloudflare Web Analytics) to monitor site performance and traffic. These services do not use tracking cookies and do not collect identifiable personal data.</p>
+    <main id="main" tabindex="-1">
+        <div class="wrap-narrow doc-page">
+            <a href="../index.html" class="back-link"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 8H3.5M7 3.5 3 8l4 4.5"/></svg>Back to Portfolio</a>
 
-            <h2>3. External Links</h2>
-            <p>Our website contains links to external projects, GitHub repositories, and other websites. We are not responsible for the privacy practices or the content of these external sites. Please review their respective privacy policies.</p>
+            <h1>Privacy <span>Policy</span></h1>
+            <p class="meta">Effective Date: August 2026 &middot; Last updated: 20 November 2026</p>
+            <p class="scope-callout"><strong>Scope:</strong> This policy covers the website at drnitz.com. The separate <a class="inline-link" href="../nnotes/privacy/">Nnotes App Privacy Policy &amp; Terms</a> governs the Nnotes Android application.</p>
 
-            <h2>4. Changes to This Policy</h2>
-            <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated effective date.</p>
+            <div class="content-box">
+                <section class="doc-section">
+                    <h2>1. Information We Collect</h2>
+                    <p>This is a personal portfolio website. We do not actively collect, store, or process any personally identifiable information (PII) from visitors. You can browse the site completely anonymously.</p>
+                </section>
 
-            <h2>5. Contact</h2>
-            <p>If you have any questions about this privacy policy or your experience on the site, email <a href="mailto:drnitz@proton.me">drnitz@proton.me</a> or reach out via the linked GitHub profiles or social channels.</p>
+                <section class="doc-section">
+                    <h2>2. Analytics and Tracking</h2>
+                    <p>We may use basic, privacy-friendly analytics services (like Cloudflare Web Analytics) to monitor site performance and traffic. These services do not use tracking cookies and do not collect identifiable personal data.</p>
+                </section>
+
+                <section class="doc-section">
+                    <h2>3. External Links</h2>
+                    <p>Our website contains links to external projects, GitHub repositories, and other websites. We are not responsible for the privacy practices or the content of these external sites. Please review their respective privacy policies.</p>
+                </section>
+
+                <section class="doc-section">
+                    <h2>4. Changes to This Policy</h2>
+                    <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated effective date.</p>
+                </section>
+
+                <section class="doc-section">
+                    <h2>5. Contact</h2>
+                    <p>If you have any questions about this privacy policy or your experience on the site, email <a class="inline-link" href="mailto:drnitz@proton.me">drnitz@proton.me</a> or reach out via the linked GitHub profiles or social channels.</p>
+                </section>
+            </div>
         </div>
     </main>
 
-        <footer>
+    <footer class="site-footer">
+        <div class="wrap-narrow doc-footer-simple" style="border-top: 0; padding: 0;">
             &copy; 2026 Dr.N. Built with curiosity.
-        </footer>
-    </div>
+        </div>
+    </footer>
+
+    <script src="../assets/site.js" defer></script>
 </body>
 </html>

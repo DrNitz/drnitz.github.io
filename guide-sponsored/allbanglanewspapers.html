@@ -1,83 +1,72 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
 <title>Building a Daily News Reading Habit: Practical Tips That Stick</title>
 <meta name="description" content="Simple, practical tips for building a daily news reading habit: choosing a few reliable sources, setting a fixed time, reading actively, and reviewing what matters.">
+<link rel="icon" href="../image/icon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/base.css">
+<link rel="stylesheet" href="../assets/site.css">
+<meta name="theme-color" id="theme-color" content="#0c1215">
+<script>
+  (function () {
+    var root = document.documentElement;
+    root.classList.add('js');
+    var stored = null;
+    try { stored = localStorage.getItem('theme'); } catch (e) {}
+    var theme = stored === 'light' || stored === 'dark'
+      ? stored
+      : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+    root.dataset.theme = theme;
+    var meta = document.getElementById('theme-color');
+    if (meta) meta.content = theme === 'light' ? '#f6f5f0' : '#0c1215';
+  })();
+</script>
 <style>
-  :root {
-    --bg: #ffffff;
-    --fg: #1c1c1c;
-    --muted: #6b6b6b;
-    --accent: #2f5d50;
-    --rule: #e7e7e7;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #141414;
-      --fg: #e6e6e6;
-      --muted: #9a9a9a;
-      --accent: #7fc4b0;
-      --rule: #2b2b2b;
-    }
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--fg);
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    font-size: 1.0625rem;
-    line-height: 1.75;
-  }
-  main {
-    max-width: 680px;
-    margin: 0 auto;
-    padding: 3rem 1.25rem 4rem;
-  }
-  h1 {
-    font-size: 2rem;
-    font-weight: 700;
-    line-height: 1.25;
-    letter-spacing: -0.01em;
-    margin: 0 0 0.75rem;
-  }
-  h2 {
-    font-size: 1.25rem;
-    font-weight: 600;
-    line-height: 1.35;
-    margin: 2.5rem 0 0.5rem;
-  }
-  p { margin: 0 0 1.1rem; }
-  .byline {
-    color: var(--muted);
-    font-size: 0.9rem;
-    margin-bottom: 2rem;
-    padding-bottom: 1.25rem;
-    border-bottom: 1px solid var(--rule);
-  }
-  ul { margin: 0 0 1.25rem; padding-left: 1.25rem; }
-  li { margin-bottom: 0.4rem; }
-  a {
-    color: var(--accent);
-    text-decoration: underline;
-    text-underline-offset: 0.2em;
-    text-decoration-thickness: 1px;
-  }
-  a:hover { text-decoration-thickness: 2px; }
-  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-  @media (max-width: 480px) {
-    main { padding-top: 2rem; }
-    h1 { font-size: 1.6rem; }
-  }
+  .article-wrap { max-width: 720px; padding: 56px 0 80px; margin-inline: auto; width: min(720px, 100% - 40px); }
+  .article-wrap h1 { font-size: clamp(2.15rem, 4.4vw, 3rem); font-weight: 600; line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 12px; }
+  .byline { font-family: var(--font-mono); color: var(--muted); font-size: 0.8rem; margin-bottom: 30px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+  .article-wrap h2 { font-size: clamp(1.35rem, 2.5vw, 1.65rem); font-weight: 700; line-height: 1.22; margin: 40px 0 10px; }
+  .article-wrap p { color: var(--text-soft); font-size: 1.03rem; line-height: 1.76; margin-bottom: 18px; }
+  .article-wrap ul { margin: 0 0 20px 22px; color: var(--text-soft); }
+  .article-wrap li { margin-bottom: 8px; line-height: 1.68; }
+  .article-wrap a { color: var(--accent); text-decoration: underline; text-decoration-color: var(--accent-line); text-underline-offset: 3px; }
+  .article-wrap a:hover { color: var(--accent-hover); text-decoration-color: currentColor; }
+  @media (max-width: 600px) { .article-wrap { padding: 36px 0 56px; width: min(720px, 100% - 32px); } }
 </style>
 </head>
 <body>
-<main>
-<article>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+  <symbol id="i-cross" viewBox="0 0 24 24"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4m11.4-11.4 1.4-1.4"/></symbol>
+</svg>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="Dr.Nitz — home">
+      <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg></span>
+      <span class="brand-text"><strong>Dr.Nitz</strong></span>
+    </a>
+    <div class="header-actions">
+      <nav class="site-nav" aria-label="Primary">
+        <a href="./">Guides</a>
+        <a href="../anraksha/">Anraksha</a>
+        <a href="../index.html">Dr.Nitz</a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme">
+        <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="article-wrap">
 <h1>Building a Daily News Reading Habit: Practical Tips That Stick</h1>
 <p class="byline">By Dr.Nitz</p>
 
@@ -113,5 +102,6 @@
 <p>A news habit is less about reading more and more about reading with a little more intention. Fix a time, keep a short list of sources, read actively, and take a note now and then. Start with one of these changes this week and add another once it feels natural.</p>
 </article>
 </main>
+<script src="../assets/site.js" defer></script>
 </body>
 </html>

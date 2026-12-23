@@ -1,9 +1,32 @@
-* { margin: 0; padding: 0; box-sizing: border-box; }
+/* Base reset & accessibility defaults */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-html { scroll-behavior: smooth; }
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+}
 
-a[href], button, summary, select, label[for] { cursor: pointer; }
-:disabled { cursor: not-allowed; }
+img, svg {
+    display: block;
+    max-width: 100%;
+}
+
+button, input, select, textarea {
+    font: inherit;
+    color: inherit;
+}
+
+a[href], button, summary, select, label[for], input[type="checkbox"], input[type="radio"] {
+    cursor: pointer;
+}
+
+:disabled, [aria-disabled="true"] {
+    cursor: not-allowed;
+}
 
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
@@ -15,4 +38,4 @@ a[href], button, summary, select, label[for] { cursor: pointer; }
     }
 }
 
-.is-hidden { display: none; }
+.is-hidden { display: none !important; }
