@@ -5,13 +5,6 @@
     padding: 72px 0 56px;
 }
 
-.anraksha-hero-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1.3fr) minmax(200px, 0.7fr);
-    gap: 48px;
-    align-items: center;
-}
-
 .kicker {
     display: inline-flex;
     align-items: center;
@@ -54,33 +47,6 @@
     color: var(--text-soft);
     max-width: 58ch;
     line-height: 1.75;
-}
-
-.anraksha-plate {
-    position: relative;
-    display: grid;
-    place-items: center;
-    aspect-ratio: 4 / 5;
-    max-width: 280px;
-    width: 100%;
-    justify-self: end;
-    border: 1px solid var(--border);
-    border-radius: var(--radius-lg);
-    background: var(--plate-bg), var(--surface-card);
-    padding: 20px;
-    overflow: hidden;
-    box-shadow: var(--shadow-md);
-}
-
-.anraksha-plate img {
-    height: 100%;
-    width: auto;
-    object-fit: contain;
-    opacity: var(--plate-opacity);
-    filter: var(--plate-filter);
-    transition: transform 0.25s ease-out, opacity 0.3s ease, filter 0.3s ease;
-    -webkit-mask-image: radial-gradient(ellipse 80% 88% at center, #000 58%, transparent 100%);
-    mask-image: radial-gradient(ellipse 80% 88% at center, #000 58%, transparent 100%);
 }
 
 /* Future topic article & card primitives preserved and aligned to theme tokens */
@@ -278,13 +244,6 @@
 .refs li { margin: 0.4em 0; }
 
 @media (max-width: 900px) {
-    .anraksha-hero-grid {
-        grid-template-columns: 1fr;
-        gap: 32px;
-    }
-    .anraksha-plate {
-        display: none;
-    }
     .card-grid,
     .fig-grid,
     .downloads {

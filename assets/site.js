@@ -151,25 +151,92 @@
         updateSpy();
     }
 
-    // Subtle parallax for framed anatomical plate (fine pointers only)
-    const plate = document.querySelector('[data-parallax-plate]');
-    if (plate && !reduceMotion && window.matchMedia('(pointer: fine)').matches) {
-        let raf = null;
-        let tx = 0;
-        let ty = 0;
-        window.addEventListener(
-            'pointermove',
-            (e) => {
-                tx = (e.clientX / window.innerWidth - 0.5) * 14;
-                ty = (e.clientY / window.innerHeight - 0.5) * 14;
-                if (!raf) {
-                    raf = requestAnimationFrame(() => {
-                        plate.style.transform = `translate3d(${tx}px, ${ty}px, 0)`;
-                        raf = null;
-                    });
-                }
-            },
-            { passive: true }
-        );
+    // Smooth 3D perspective tilt & depth interaction for background anatomical figure
+    const anatomyFig = document.getElementById('anatomy-figure');
+    if (anatomyFig && !reduceMotion) {
+        const finePointer = window.matchMedia('(pointer: fine)').matches;
+        let rafId = null;
+        let targetX = 0, targetY = 0, targetZ = 0, targetRx = 0, targetRy = 0;
+        let curX = 0, curY = 0, curZ = 0, curRx = 0, curRy = 0;
+        let pointerNx = 0, pointerNy = 0;
+
+        function computeTargets() {
+            const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+            const scrollProg = Math.min(1, Math.max(0, window.scrollY / maxScroll));
+            const scrollRx = (scrollProg - 0.5) * -6;
+            const scrollYOffset = (scrollProg - 0.5) * -22;
+
+            if (finePointer) {
+                const dist = Math.min(1, Math.hypot(pointerNx, pointerNy));
+                targetX = pointerNx * 22;
+                targetY = pointerNy * 16 + scrollYOffset;
+                targetZ = (1 - dist) * 24;
+                targetRy = pointerNx * 14;
+                targetRx = -pointerNy * 9 + scrollRx;
+            } else {
+                targetX = 0;
+                targetY = scrollYOffset;
+                targetZ = Math.sin(scrollProg * Math.PI) * 16;
+                targetRy = (scrollProg - 0.5) * 8;
+                targetRx = scrollRx;
+            }
+        }
+
+        function tick() {
+            const ease = 0.075;
+            curX += (targetX - curX) * ease;
+            curY += (targetY - curY) * ease;
+            curZ += (targetZ - curZ) * ease;
+            curRx += (targetRx - curRx) * ease;
+            curRy += (targetRy - curRy) * ease;
+
+            anatomyFig.style.transform =
+                `translate3d(${curX.toFixed(2)}px, ${curY.toFixed(2)}px, ${curZ.toFixed(2)}px) ` +
+                `rotateX(${curRx.toFixed(2)}deg) rotateY(${curRy.toFixed(2)}deg)`;
+
+            const settled =
+                Math.abs(targetX - curX) < 0.05 &&
+                Math.abs(targetY - curY) < 0.05 &&
+                Math.abs(targetZ - curZ) < 0.05 &&
+                Math.abs(targetRx - curRx) < 0.02 &&
+                Math.abs(targetRy - curRy) < 0.02;
+
+            if (settled) {
+                rafId = null;
+            } else {
+                rafId = requestAnimationFrame(tick);
+            }
+        }
+
+        function startLoop() {
+            computeTargets();
+            if (!rafId) rafId = requestAnimationFrame(tick);
+        }
+
+        if (finePointer) {
+            window.addEventListener(
+                'pointermove',
+                (e) => {
+                    pointerNx = (e.clientX / window.innerWidth - 0.5) * 2;
+                    pointerNy = (e.clientY / window.innerHeight - 0.5) * 2;
+                    startLoop();
+                },
+                { passive: true }
+            );
+            document.addEventListener('pointerleave', () => {
+                pointerNx = 0;
+                pointerNy = 0;
+                startLoop();
+            });
+            window.addEventListener('blur', () => {
+                pointerNx = 0;
+                pointerNy = 0;
+                startLoop();
+            });
+        }
+
+        window.addEventListener('scroll', startLoop, { passive: true });
+        window.addEventListener('resize', startLoop, { passive: true });
+        startLoop();
     }
 })();
